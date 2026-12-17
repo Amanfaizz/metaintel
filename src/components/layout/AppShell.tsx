@@ -12,8 +12,10 @@ import {
   Menu,
   X,
   Cpu,
+  MessageSquare,
 } from 'lucide-react';
 import { useAppContext } from '../../context/AppContext';
+import { ChatDrawer } from '../chat/ChatDrawer';
 
 const NAV_ITEMS = [
   { to: '/', label: 'Overview', icon: LayoutDashboard, end: true },
@@ -36,6 +38,7 @@ export const AppShell: React.FC = () => {
     providerConfig,
   } = useAppContext();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [chatOpen, setChatOpen] = useState(false);
 
   const sidebarContent = (
     <div className="flex h-full flex-col bg-[#0E1014] border-r border-[#22252C]">
@@ -167,6 +170,15 @@ export const AppShell: React.FC = () => {
                   : 'Demo Mode (No API)'}
               </span>
             </div>
+
+            {/* Ask AI Drawer Trigger */}
+            <button
+              onClick={() => setChatOpen(true)}
+              className="inline-flex items-center gap-1.5 rounded-full border border-indigo-500/40 bg-indigo-500/15 px-3 py-1 text-xs font-medium text-indigo-300 hover:bg-indigo-500/25 transition-colors"
+            >
+              <MessageSquare className="h-3.5 w-3.5" />
+              <span>Ask AI</span>
+            </button>
           </div>
         </header>
 
@@ -177,6 +189,8 @@ export const AppShell: React.FC = () => {
           </div>
         </main>
       </div>
+
+      <ChatDrawer open={chatOpen} onClose={() => setChatOpen(false)} />
     </div>
   );
 };
