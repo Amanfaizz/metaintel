@@ -1,0 +1,16 @@
+BACKGROUND
+This project describes a compact air-quality monitoring prototype using low-cost sensors, periodic sampling and microcontroller-based data collection. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+CONTRIBUTION
+The work titled “An Evaluation of low-cost air quality monitoring” was developed by Dev Fernandes, Ibrahim Shetty and Aarav Kapoor.
+
+ACADEMIC CONTEXT
+The submission is associated with Electronics and Communication Engineering.
+
+RECORD NOTE
+The final version was submitted 2025-12-03.
+
+ADDITIONAL NOTES
+A comparison example from the Computer Science and Engineering unit was discussed in the previous semester.
+
+This work is concerned with IoT, sensors, air quality, embedded systems.

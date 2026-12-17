@@ -1,0 +1,12 @@
+Urban Traffic Flow Forecasting — A Prototype Study
+
+This work examines traffic-volume patterns across urban road segments and forecasting methods for congestion-aware transport planning. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+This submission was prepared by Aisha Nair for the Computer Science and Engineering.
+
+The final copy was handed in on July 2024.
+
+ADDITIONAL NOTES
+A comparison example from the Computer Science and Engineering unit was discussed in the previous semester.
+
+Focus areas: time series, traffic prediction, smart city.

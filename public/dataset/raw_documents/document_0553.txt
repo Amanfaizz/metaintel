@@ -1,0 +1,16 @@
+BACKGROUND
+This project describes a compact air-quality monitoring prototype using low-cost sensors, periodic sampling and microcontroller-based data collection. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+CONTRIBUTION
+The work titled “An Evaluation of low-cost air quality monitoring” was developed by Om Reddy and Sana Iyer.
+
+ACADEMIC CONTEXT
+The submission is associated with Electronics and Communication Engineering.
+
+RECORD NOTE
+The final version was submitted July 2024.
+
+ADDITIONAL NOTES
+The background refers to a workshop held on 05/04/2022 and a paper by Arjun Mehta published in 2020.
+
+The principal themes include IoT, sensors, air quality, embedded systems.

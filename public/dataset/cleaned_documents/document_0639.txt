@@ -1,0 +1,15 @@
+NOTES
+This study examines factors associated with photovoltaic power output and evaluates data-driven estimation under changing environmental conditions. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+At the conclusion, the team identified the study as Solar Power Output Estimation Using a Data-Driven Approach.
+
+Contributors listed in the register are Aarav Bhat, Suhana Kulkarni and Pranav Patel.
+
+Departmental filing took place during December 3, 2025.
+
+The work was undertaken under Electrical and Electronics Engineering.
+
+ADDITIONAL NOTES
+A comparison example from the Computer Science and Engineering unit was discussed in the previous semester.
+
+This work is concerned with renewable energy, solar power, forecasting.

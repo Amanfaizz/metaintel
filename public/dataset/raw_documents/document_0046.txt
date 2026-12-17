@@ -1,0 +1,15 @@
+EXECUTIVE SUMMARY
+This research investigates classification of water-quality observations using physical and chemical measurements, with attention to data quality and evaluation. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+Authorship note: contributors are Aarav Kapoor.
+
+The academic unit is the Artificial Intelligence and Machine Learning.
+
+An archive entry records submission in 15 July 2024.
+
+Document reference: Water Quality Classification.
+
+ADDITIONAL NOTES
+Related work cites Dr. Kavita Rao (2021), a survey dated 12 January 2022 and a pilot exercise in March 2023.
+
+Focus areas: water quality, machine learning, environment.

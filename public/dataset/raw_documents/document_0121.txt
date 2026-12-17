@@ -1,0 +1,12 @@
+CROP DISEASE DETECTION
+
+Prepared by Neel Sharma.
+
+Submitted to Artificial Intelligence and Machine Learning on July 2024.
+
+This study explores image-based identification of crop diseases from leaf photographs, including image acquisition, preprocessing, feature representation and classification. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+ADDITIONAL NOTES
+Acknowledgements mention laboratory coordinator Neha Iyer and reviewer S. Menon; these are not document contributors.
+
+The principal themes include computer vision, crop disease, agriculture.

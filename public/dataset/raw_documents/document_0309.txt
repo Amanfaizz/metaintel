@@ -1,0 +1,15 @@
+NOTES
+This study examines factors associated with photovoltaic power output and evaluates data-driven estimation under changing environmental conditions. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+At the conclusion, the team identified the study as Solar Power Output Estimation Using a Data-Driven Approach.
+
+Contributors listed in the register are Manav Naidu, Diya Khan, Ibrahim Patel and Kabir Rao.
+
+Departmental filing took place during December 3, 2025.
+
+The work was undertaken under Computer Science and Engineering.
+
+ADDITIONAL NOTES
+Related work cites Dr. Kavita Rao (2021), a survey dated 12 January 2022 and a pilot exercise in March 2023.
+
+The principal themes include renewable energy, solar power, forecasting.

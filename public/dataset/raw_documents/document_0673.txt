@@ -1,0 +1,16 @@
+BACKGROUND
+This project describes a compact air-quality monitoring prototype using low-cost sensors, periodic sampling and microcontroller-based data collection. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+CONTRIBUTION
+The work titled “An Evaluation of low-cost air quality monitoring” was developed by Kabir Naidu, Fatima Ghosh, Harsh Nair and Kiara D'Souza.
+
+ACADEMIC CONTEXT
+The submission is associated with Electronics and Communication Engineering.
+
+RECORD NOTE
+The final version was submitted 15/07/2024.
+
+ADDITIONAL NOTES
+Acknowledgements mention laboratory coordinator Neha Iyer and reviewer S. Menon; these are not document contributors.
+
+The principal themes include IoT, sensors, air quality, embedded systems.

@@ -1,0 +1,14 @@
+Design and Assessment of library resource recommendation
+
+This project explores ranking and recommendation of library resources using item metadata and relevance-oriented evaluation. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+Contributors: Saira Kulkarni, Rohan Kapoor and Farhan Verma
+
+Submission date: 15 July 2024
+
+Academic unit: Information Science and Engineering
+
+ADDITIONAL NOTES
+A comparison example from the Computer Science and Engineering unit was discussed in the previous semester.
+
+Focus areas: recommendation systems, information retrieval, ranking.

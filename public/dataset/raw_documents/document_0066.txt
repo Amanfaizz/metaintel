@@ -1,0 +1,15 @@
+EXECUTIVE SUMMARY
+This research investigates classification of water-quality observations using physical and chemical measurements, with attention to data quality and evaluation. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+Authorship note: contributors are Tanvi Pillai, Reyansh Mehta and Arjun Iyer.
+
+The academic unit is the Mechanical Engineering.
+
+An archive entry records submission in 2024-07-15.
+
+Document reference: Water Quality Classification.
+
+ADDITIONAL NOTES
+A comparison example from the Computer Science and Engineering unit was discussed in the previous semester.
+
+Focus areas: water quality, machine learning, environment.

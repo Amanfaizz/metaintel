@@ -1,0 +1,12 @@
+CROP DISEASE DETECTION
+
+Prepared by Aditya Shetty, Fatima Ghosh, Nisha Pillai and Aarav Menon.
+
+Submitted to Artificial Intelligence and Machine Learning on 03 December 2025.
+
+This study explores image-based identification of crop diseases from leaf photographs, including image acquisition, preprocessing, feature representation and classification. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+ADDITIONAL NOTES
+Related work cites Dr. Kavita Rao (2021), a survey dated 12 January 2022 and a pilot exercise in March 2023.
+
+This work is concerned with computer vision, crop disease, agriculture.

@@ -1,0 +1,14 @@
+Project / study: Campus Energy Analytics Using a Data-Driven Approach
+
+Team members — Harsh Kulkarni and Yash Verma
+
+Unit (Data Science)
+
+Filed: 15/07/2024
+
+This report analyses electricity-use patterns in campus buildings and identifies opportunities for improved scheduling and conservation. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+ADDITIONAL NOTES
+The background refers to a workshop held on 05/04/2022 and a paper by Arjun Mehta published in 2020.
+
+Focus areas: energy efficiency, sustainability, building analytics.

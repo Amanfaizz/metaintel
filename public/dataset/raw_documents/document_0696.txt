@@ -1,0 +1,16 @@
+EXECUTIVE SUMMARY
+This research investigates classification of water-quality observations using physical and chemical measurements, with attention to data quality and evaluation. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+Authorship note: contributors are Mira Naidu, Meera Ghosh and Sana Kulkarni.
+
+The academic unit is the Department of Data Science.
+
+An archive entry records submission in July 15, 2024.
+
+Document reference: Water Quality Classification.
+
+ADDITIONAL NOTES
+A comparison example from the Computer Science and Engineering unit was discussed in the previous semester.
+
+INDEX TERMS
+water quality, machine learning, environment.

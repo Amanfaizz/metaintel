@@ -1,0 +1,15 @@
+SUBMISSION RECORD
+Title entry — An Evaluation of assistive navigation prototype
+
+Contributor details were supplied by Kabir Bhat, Ira Malhotra, Pooja Desai and Rohan Bhat.
+
+The document reached the department on 15/07/2024.
+
+This prototype explores accessible navigation support through location-aware guidance, interface feedback and user-centred design. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+Academic unit: Information Science and Engineering.
+
+ADDITIONAL NOTES
+The background refers to a workshop held on 05/04/2022 and a paper by Arjun Mehta published in 2020.
+
+Focus areas: accessibility, mobile computing, navigation.

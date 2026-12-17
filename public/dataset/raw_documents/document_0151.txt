@@ -1,0 +1,12 @@
+CROP DISEASE DETECTION
+
+Prepared by Suhana Rao.
+
+Submitted to Artificial Intelligence and Machine Learning on 2024/07/15.
+
+This study explores image-based identification of crop diseases from leaf photographs, including image acquisition, preprocessing, feature representation and classification. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+ADDITIONAL NOTES
+A comparison example from the Computer Science and Engineering unit was discussed in the previous semester.
+
+This work is concerned with computer vision, crop disease, agriculture.

@@ -1,0 +1,15 @@
+EXECUTIVE SUMMARY
+This research investigates classification of water-quality observations using physical and chemical measurements, with attention to data quality and evaluation. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+Authorship note: contributors are Ananya Khan, Ananya Malhotra, Vivaan Kapoor and Aisha Bose.
+
+The academic unit is the Information Science and Engineering.
+
+An archive entry records submission in July 2024.
+
+Document reference: Water Quality Classification.
+
+ADDITIONAL NOTES
+Related work cites Dr. Kavita Rao (2021), a survey dated 12 January 2022 and a pilot exercise in March 2023.
+
+No separate keyword list was included in the supplied copy.

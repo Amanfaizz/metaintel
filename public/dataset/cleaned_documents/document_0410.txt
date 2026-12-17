@@ -1,0 +1,14 @@
+Design and Assessment of library resource recommendation
+
+This project explores ranking and recommendation of library resources using item metadata and relevance-oriented evaluation. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+Contributors: Neel Joshi, Yash Shetty, Fatima Das and Diya Pillai
+
+Submission date: 2024-07-15
+
+Academic unit: Department of Data Science
+
+ADDITIONAL NOTES
+Related work cites Dr. Kavita Rao (2021), a survey dated 12 January 2022 and a pilot exercise in March 2023.
+
+Focus areas: recommendation systems, information retrieval, ranking.

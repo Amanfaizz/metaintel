@@ -1,0 +1,14 @@
+Project / study: Campus Energy Analytics Using a Data-Driven Approach
+
+Team members — Pranav Saxena and Dev Sharma
+
+Unit (Computer Science)
+
+Filed: 15th July 2024
+
+This report analyses electricity-use patterns in campus buildings and identifies opportunities for improved scheduling and conservation. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+ADDITIONAL NOTES
+A comparison example from the Computer Science and Engineering unit was discussed in the previous semester.
+
+Focus areas: energy efficiency, sustainability, building analytics.

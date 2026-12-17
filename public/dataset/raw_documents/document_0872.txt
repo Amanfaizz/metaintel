@@ -1,0 +1,12 @@
+Urban Traffic Flow Forecasting — A Prototype Study
+
+This work examines traffic-volume patterns across urban road segments and forecasting methods for congestion-aware transport planning. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+This submission was prepared by Yash Fernandes, Mira Mehta, Kiara Khan and Aarav Kapoor for the Computer Science and Engineering.
+
+The final copy was handed in on 15 July 2024.
+
+ADDITIONAL NOTES
+The background refers to a workshop held on 05/04/2022 and a paper by Arjun Mehta published in 2020.
+
+No separate keyword list was included in the supplied copy.

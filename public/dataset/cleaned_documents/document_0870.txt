@@ -1,0 +1,14 @@
+Design and Assessment of library resource recommendation
+
+This project explores ranking and recommendation of library resources using item metadata and relevance-oriented evaluation. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+Contributors: Ananya Sharma, Neel Malhotra and Aarav Naidu
+
+Submission date: December 3, 2025
+
+Academic unit: Mechanical Engineering
+
+ADDITIONAL NOTES
+Acknowledgements mention laboratory coordinator Neha Iyer and reviewer S. Menon; these are not document contributors.
+
+Focus areas: recommendation systems, information retrieval, ranking.

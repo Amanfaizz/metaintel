@@ -1,0 +1,14 @@
+EXECUTIVE SUMMARY
+This research investigates classification of water-quality observations using physical and chemical measurements, with attention to data quality and evaluation. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+Authorship note: contributors are Aisha Menon, Manav Bhat, Kavya Saxena and Tara Patel.
+
+The academic unit is the Artificial Intelligence and Machine Learning.
+
+Document reference: Water Quality Classification.
+
+ADDITIONAL NOTES
+The background refers to a workshop held on 05/04/2022 and a paper by Arjun Mehta published in 2020.
+
+INDEX TERMS
+water quality, machine learning, environment.

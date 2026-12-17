@@ -1,0 +1,14 @@
+This proposal considers sensor-assisted waste-bin monitoring and collection-route planning to improve urban operations. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+The report is referred to in the project register as “Smart Waste Collection — A Prototype Study”.
+
+Administrative context: Computer Science and Engineering.
+
+Prepared by Neel Menon.
+
+Register date: December 3, 2025.
+
+ADDITIONAL NOTES
+Related work cites Dr. Kavita Rao (2021), a survey dated 12 January 2022 and a pilot exercise in March 2023.
+
+The principal themes include IoT, waste management, route optimisation.

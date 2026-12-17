@@ -1,0 +1,11 @@
+OVERVIEW
+This report summarises a software development internship, including assigned tasks, implementation work, collaboration and lessons learned. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+This document, titled Design and Assessment of student internship experience, was prepared by Neel Pillai and Nisha Menon.
+
+It forms part of the work of the Department of Data Science and was submitted on December 3, 2025.
+
+ADDITIONAL NOTES
+Acknowledgements mention laboratory coordinator Neha Iyer and reviewer S. Menon; these are not document contributors.
+
+This work is concerned with internship, software development, teamwork.

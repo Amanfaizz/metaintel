@@ -1,0 +1,15 @@
+Project / study: Campus Energy Analytics Using a Data-Driven Approach
+
+Team members — Nisha Chatterjee
+
+Unit (Computer Science)
+
+Filed: 15/07/2024
+
+This report analyses electricity-use patterns in campus buildings and identifies opportunities for improved scheduling and conservation. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+ADDITIONAL NOTES
+Related work cites Dr. Kavita Rao (2021), a survey dated 12 January 2022 and a pilot exercise in March 2023.
+
+INDEX TERMS
+energy efficiency, sustainability, building analytics.

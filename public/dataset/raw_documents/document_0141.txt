@@ -1,0 +1,12 @@
+CROP DISEASE DETECTION
+
+Prepared by Kiara Nair, Reyansh Mehta, Farhan Reddy and Aarav Bose.
+
+Submitted to Information Science and Engineering on July 15, 2024.
+
+This study explores image-based identification of crop diseases from leaf photographs, including image acquisition, preprocessing, feature representation and classification. The workflow records assumptions, input quality, evaluation criteria and limitations. The proto​type requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+ADDITIONAL NOTES
+A comparison example from the Computer Science and Engineering unit was discussed in the previous semester.
+
+The principal themes include computer vision, crop disease, agriculture.

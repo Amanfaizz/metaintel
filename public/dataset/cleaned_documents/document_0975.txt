@@ -1,0 +1,11 @@
+OVERVIEW
+This report summarises a software development internship, including assigned tasks, implementation work, collaboration and lessons learned. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+This document, titled Design and Assessment of student internship experience, was prepared by Reyansh Sharma, Farhan Naidu, Ananya Patel and Nisha Das.
+
+It forms part of the work of the Mechanical Engineering and was submitted on 2024-07-15.
+
+ADDITIONAL NOTES
+The background refers to a workshop held on 05/04/2022 and a paper by Arjun Mehta published in 2020.
+
+This work is concerned with internship, software development, teamwork.

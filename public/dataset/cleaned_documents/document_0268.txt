@@ -1,0 +1,14 @@
+SUBMISSION RECORD
+Title entry — An Evaluation of assistive navigation prototype
+
+Contributor details were supplied by Yash Naidu and Suhana Malhotra.
+
+The document reached the department on 2024-07-15.
+
+This prototype explores accessible navigation support through location-aware guidance, interface feedback and user-centred design. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+ADDITIONAL NOTES
+Acknowledgements mention laboratory coordinator Neha Iyer and reviewer S. Menon; these are not document contributors.
+
+INDEX TERMS
+accessibility, mobile computing, navigation.

@@ -1,0 +1,1001 @@
+﻿document_id,file_name,gold_title,gold_authors,gold_date,gold_department,gold_keywords,missing_fields,split
+DOC-0001,document_0001.txt,Crop Disease Detection,Vivaan Desai; Dev Bhat,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0002,document_0002.txt,Urban Traffic Flow Forecasting — A Prototype Study,Ananya Chatterjee; Kabir Mehta,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0003,document_0003.txt,An Evaluation of low-cost air quality monitoring,Fatima Ghosh; Rohan Kapoor,2025-12-03,Mechanical Engineering,"IoT, sensors, air quality, embedded systems",,train
+DOC-0004,document_0004.txt,Campus Energy Analytics Using a Data-Driven Approach,Saira D'Souza; Kabir Desai; Aditya Naidu,2024-07-15,,"energy efficiency, sustainability, building analytics",department,train
+DOC-0005,document_0005.txt,Design and Assessment of student internship experience,Diya Rao; Kiara Sharma; Pranav Desai,2025-12-03,Information Science,"internship, software development, teamwork",,train
+DOC-0006,document_0006.txt,Water Quality Classification,Kavya Mehta; Suhana Chatterjee; Reyansh Nair,2024-07-15,AIML,"water quality, machine learning, environment",,train
+DOC-0007,document_0007.txt,Smart Waste Collection — A Prototype Study,Aisha Pillai; Rohan Mehta,2024-07,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0008,document_0008.txt,An Evaluation of assistive navigation prototype,Meera D'Souza; Zoya Khan,,Information Science,"accessibility, mobile computing, navigation",date,train
+DOC-0009,document_0009.txt,Solar Power Output Estimation Using a Data-Driven Approach,Meera Pillai; Saira Shetty; Manav Bhat; Neel Shetty,2024-07-15,Mechanical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0010,document_0010.txt,Design and Assessment of library resource recommendation,Sana Fernandes; Fatima Chatterjee; Manav Bhat,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0011,document_0011.txt,Crop Disease Detection,Om Patel; Vivaan Reddy; Fatima Verma,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0012,document_0012.txt,Urban Traffic Flow Forecasting — A Prototype Study,,2024-07-15,Computer Science,"time series, traffic prediction, smart city",authors,train
+DOC-0013,document_0013.txt,An Evaluation of low-cost air quality monitoring,Rahul Pillai; Om Saxena; Saira Desai,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0014,document_0014.txt,Campus Energy Analytics Using a Data-Driven Approach,Arjun Chatterjee; Farhan Kulkarni; Ishita D'Souza,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0015,document_0015.txt,Design and Assessment of student internship experience,Ishita Kapoor; Reyansh Das; Vivaan Shetty,2025-12-03,Electronics and Communication,"internship, software development, teamwork",,train
+DOC-0016,document_0016.txt,Water Quality Classification,Yash Verma; Yash Reddy,,AIML,"water quality, machine learning, environment",date,train
+DOC-0017,document_0017.txt,Smart Waste Collection — A Prototype Study,Sana Naidu,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0018,document_0018.txt,An Evaluation of assistive navigation prototype,Zoya Reddy,2024-07-15,AIML,"accessibility, mobile computing, navigation",,train
+DOC-0019,document_0019.txt,Solar Power Output Estimation Using a Data-Driven Approach,Ananya Saxena; Saira Joshi; Aarav Nair; Kabir Kapoor,2024-07-15,Electrical Engineering,,keywords,train
+DOC-0020,document_0020.txt,Design and Assessment of library resource recommendation,Diya Fernandes; Om Nair; Pranav Kapoor; Zoya Sharma,,Data Science,"recommendation systems, information retrieval, ranking",date,train
+DOC-0021,document_0021.txt,Crop Disease Detection,Harsh Saxena; Kabir Verma,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0022,document_0022.txt,Urban Traffic Flow Forecasting — A Prototype Study,Zoya Nair; Aditya Ghosh; Rohan Bose,2025-12-03,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0023,document_0023.txt,An Evaluation of low-cost air quality monitoring,Ibrahim Bose; Zoya D'Souza; Rohan Menon,2024-07,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0024,document_0024.txt,Campus Energy Analytics Using a Data-Driven Approach,Vivaan Verma; Vivaan Mehta; Pooja Chatterjee,,Data Science,"energy efficiency, sustainability, building analytics",date,train
+DOC-0025,document_0025.txt,Design and Assessment of student internship experience,Farhan Saxena; Aditya Bose,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0026,document_0026.txt,Water Quality Classification,Ira Sharma; Pooja Fernandes,2024-07-15,AIML,"water quality, machine learning, environment",,train
+DOC-0027,document_0027.txt,Smart Waste Collection — A Prototype Study,Ibrahim Chatterjee,2024-07-15,Electronics and Communication,"IoT, waste management, route optimisation",,train
+DOC-0028,document_0028.txt,An Evaluation of assistive navigation prototype,Dev Fernandes; Tara Khan; Om Sharma,2024-07-15,Information Science,,keywords,train
+DOC-0029,document_0029.txt,Solar Power Output Estimation Using a Data-Driven Approach,Om Kapoor,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0030,document_0030.txt,Design and Assessment of library resource recommendation,Ira Menon,2024-07-15,Mechanical Engineering,"recommendation systems, information retrieval, ranking",,train
+DOC-0031,document_0031.txt,Crop Disease Detection,Pooja Bhat; Diya Ghosh,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0032,document_0032.txt,Urban Traffic Flow Forecasting — A Prototype Study,Aditya Malhotra; Aisha Kulkarni; Reyansh Chatterjee,2025-12-03,Computer Science,,keywords,train
+DOC-0033,document_0033.txt,An Evaluation of low-cost air quality monitoring,Yash Desai; Kiara Menon; Dev Malhotra,2024-07-15,AIML,"IoT, sensors, air quality, embedded systems",,train
+DOC-0034,document_0034.txt,Campus Energy Analytics Using a Data-Driven Approach,Mira Das; Kavya Kulkarni; Zoya Iyer,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0035,document_0035.txt,Design and Assessment of student internship experience,Arjun Nair; Ira Nair; Suhana D'Souza,2024-07,Information Science,"internship, software development, teamwork",,train
+DOC-0036,document_0036.txt,Water Quality Classification,Pranav Bhat; Harsh Chatterjee,,Electrical Engineering,"water quality, machine learning, environment",date,train
+DOC-0037,document_0037.txt,Smart Waste Collection — A Prototype Study,Dev Kapoor; Ishita Nair,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0038,document_0038.txt,An Evaluation of assistive navigation prototype,Aarav Khan; Meera Bose; Reyansh Bhat,2025-12-03,,"accessibility, mobile computing, navigation",department,train
+DOC-0039,document_0039.txt,Solar Power Output Estimation Using a Data-Driven Approach,Zoya Bhat; Suhana Sharma; Arjun Shetty,2024-07-15,Information Science,"renewable energy, solar power, forecasting",,train
+DOC-0040,document_0040.txt,Design and Assessment of library resource recommendation,Suhana Iyer; Farhan Pillai,2024-07-15,,"recommendation systems, information retrieval, ranking",department,train
+DOC-0041,document_0041.txt,Crop Disease Detection,Kavya Das,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0042,document_0042.txt,Urban Traffic Flow Forecasting — A Prototype Study,Ishita Nair; Sana Kapoor,2024-07,Mechanical Engineering,"time series, traffic prediction, smart city",,train
+DOC-0043,document_0043.txt,An Evaluation of low-cost air quality monitoring,Nisha Rao,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0044,document_0044.txt,Campus Energy Analytics Using a Data-Driven Approach,Neel Fernandes; Yash Sharma,,Data Science,"energy efficiency, sustainability, building analytics",date,train
+DOC-0045,document_0045.txt,Design and Assessment of student internship experience,Pranav Joshi; Rahul Sharma,2025-12-03,Mechanical Engineering,"internship, software development, teamwork",,train
+DOC-0046,document_0046.txt,Water Quality Classification,Aarav Kapoor,2024-07-15,AIML,"water quality, machine learning, environment",,train
+DOC-0047,document_0047.txt,Smart Waste Collection — A Prototype Study,Ananya Patel,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0048,document_0048.txt,An Evaluation of assistive navigation prototype,Dev Nair; Farhan Bhat,2024-07-15,,"accessibility, mobile computing, navigation",department,train
+DOC-0049,document_0049.txt,Solar Power Output Estimation Using a Data-Driven Approach,Rohan D'Souza; Tara Mehta; Tara Ghosh,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0050,document_0050.txt,Design and Assessment of library resource recommendation,Tara Menon; Aarav Chatterjee,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0051,document_0051.txt,Crop Disease Detection,Tara Kapoor; Dev Rao; Saira Desai,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0052,document_0052.txt,Urban Traffic Flow Forecasting — A Prototype Study,Dev Kapoor; Suhana Naidu; Kiara Shetty; Aarav Verma,2024-07,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0053,document_0053.txt,An Evaluation of low-cost air quality monitoring,Diya Saxena,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0054,document_0054.txt,Campus Energy Analytics Using a Data-Driven Approach,Suhana Rao; Ira Fernandes,2025-12-03,Electronics and Communication,"energy efficiency, sustainability, building analytics",,train
+DOC-0055,document_0055.txt,Design and Assessment of student internship experience,Ira Sharma; Reyansh Joshi; Ibrahim Malhotra,2025-12-03,Information Science,"internship, software development, teamwork",,train
+DOC-0056,document_0056.txt,Water Quality Classification,Fatima Reddy; Neel Bhat; Neel Das,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0057,document_0057.txt,Smart Waste Collection — A Prototype Study,Rohan Naidu; Zoya Menon; Dev Iyer; Aarav Bhat,2024-07-15,Electronics and Communication,,keywords,train
+DOC-0058,document_0058.txt,An Evaluation of assistive navigation prototype,Arjun Reddy; Suhana Chatterjee; Ira Saxena; Zoya Fernandes,2025-12-03,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0059,document_0059.txt,Solar Power Output Estimation Using a Data-Driven Approach,Reyansh D'Souza; Ishita Chatterjee; Neel Fernandes; Diya Saxena,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0060,document_0060.txt,Design and Assessment of library resource recommendation,Rahul Malhotra; Mira Shetty,2024-07-15,,"recommendation systems, information retrieval, ranking",department,train
+DOC-0061,document_0061.txt,Crop Disease Detection,Aisha Ghosh; Harsh Fernandes; Aarav Rao,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0062,document_0062.txt,Urban Traffic Flow Forecasting — A Prototype Study,Nisha Das; Fatima Pillai; Pranav Menon,2025-12-03,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0063,document_0063.txt,An Evaluation of low-cost air quality monitoring,Tanvi Bhat; Saira Joshi; Arjun Iyer; Dev Kulkarni,2024-07-15,Mechanical Engineering,"IoT, sensors, air quality, embedded systems",,train
+DOC-0064,document_0064.txt,Campus Energy Analytics Using a Data-Driven Approach,Aditya Kulkarni; Ira Desai; Pranav Bose; Arjun Menon,,Data Science,"energy efficiency, sustainability, building analytics",date,train
+DOC-0065,document_0065.txt,Design and Assessment of student internship experience,Vivaan Pillai,2025-12-03,Information Science,"internship, software development, teamwork",,train
+DOC-0066,document_0066.txt,Water Quality Classification,Tanvi Pillai; Reyansh Mehta; Arjun Iyer,2024-07-15,Mechanical Engineering,"water quality, machine learning, environment",,train
+DOC-0067,document_0067.txt,Smart Waste Collection — A Prototype Study,Rahul Shetty; Tara Joshi; Diya Sharma; Fatima Fernandes,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0068,document_0068.txt,An Evaluation of assistive navigation prototype,Zoya Joshi; Dev Menon,,Information Science,"accessibility, mobile computing, navigation",date,train
+DOC-0069,document_0069.txt,Solar Power Output Estimation Using a Data-Driven Approach,Kiara Bhat; Mira Fernandes; Kavya Reddy,2024-07-15,Mechanical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0070,document_0070.txt,Design and Assessment of library resource recommendation,Dev Kapoor; Kavya Sharma,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0071,document_0071.txt,Crop Disease Detection,Om Rao; Ishita D'Souza; Aarav Naidu,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0072,document_0072.txt,Urban Traffic Flow Forecasting — A Prototype Study,,2024-07-15,Data Science,"time series, traffic prediction, smart city",authors,train
+DOC-0073,document_0073.txt,An Evaluation of low-cost air quality monitoring,Pranav Mehta; Suhana Saxena,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0074,document_0074.txt,Campus Energy Analytics Using a Data-Driven Approach,Neel Das; Fatima Sharma; Farhan D'Souza; Kiara Joshi,2025-12-03,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0075,document_0075.txt,Design and Assessment of student internship experience,Manav Iyer; Pooja Pillai,2024-07-15,Electrical Engineering,"internship, software development, teamwork",,train
+DOC-0076,document_0076.txt,Water Quality Classification,Neel D'Souza; Manav Joshi; Harsh Shetty; Rohan Chatterjee,2024-07-15,AIML,"water quality, machine learning, environment",,train
+DOC-0077,document_0077.txt,Smart Waste Collection — A Prototype Study,Suhana Das; Manav Naidu; Aarav Nair; Ananya Mehta,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0078,document_0078.txt,An Evaluation of assistive navigation prototype,Vivaan Pillai; Sana Bhat,2024-07,Data Science,"accessibility, mobile computing, navigation",,train
+DOC-0079,document_0079.txt,Solar Power Output Estimation Using a Data-Driven Approach,Kiara Ghosh; Kavya Nair; Mira Pillai; Neel Joshi,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0080,document_0080.txt,Design and Assessment of library resource recommendation,Reyansh Rao,,Data Science,"recommendation systems, information retrieval, ranking",date,train
+DOC-0081,document_0081.txt,Crop Disease Detection,Ananya Ghosh; Aisha Das,2024-07-15,Data Science,"computer vision, crop disease, agriculture",,train
+DOC-0082,document_0082.txt,Urban Traffic Flow Forecasting — A Prototype Study,Om Sharma,2025-12-03,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0083,document_0083.txt,An Evaluation of low-cost air quality monitoring,Neel Khan; Om Fernandes; Ibrahim Chatterjee,2024-07,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0084,document_0084.txt,Campus Energy Analytics Using a Data-Driven Approach,,2024-07,Computer Science,"energy efficiency, sustainability, building analytics",authors,train
+DOC-0085,document_0085.txt,Design and Assessment of student internship experience,Tara Kulkarni; Diya Das,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0086,document_0086.txt,Water Quality Classification,Pooja Rao; Kiara D'Souza; Rahul Patel,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0087,document_0087.txt,Smart Waste Collection — A Prototype Study,Aditya Nair; Ishita Naidu; Tanvi Nair,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0088,document_0088.txt,An Evaluation of assistive navigation prototype,Pranav Sharma; Harsh Patel; Mira Nair; Rahul Bose,2025-12-03,Information Science,,keywords,train
+DOC-0089,document_0089.txt,Solar Power Output Estimation Using a Data-Driven Approach,Saira D'Souza; Diya Bhat,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0090,document_0090.txt,Design and Assessment of library resource recommendation,Reyansh Saxena,2024-07-15,AIML,"recommendation systems, information retrieval, ranking",,train
+DOC-0091,document_0091.txt,Crop Disease Detection,Meera Bose; Ishita Fernandes; Ishita Patel; Yash Bose,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0092,document_0092.txt,Urban Traffic Flow Forecasting — A Prototype Study,Manav Pillai; Ibrahim Sharma,2025-12-03,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0093,document_0093.txt,An Evaluation of low-cost air quality monitoring,Tanvi Naidu; Reyansh Iyer; Fatima Kapoor,2025-12-03,Electrical Engineering,"IoT, sensors, air quality, embedded systems",,train
+DOC-0094,document_0094.txt,Campus Energy Analytics Using a Data-Driven Approach,Pooja D'Souza; Manav Shetty,2025-12-03,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0095,document_0095.txt,Design and Assessment of student internship experience,Fatima Rao; Ira Reddy; Saira Rao,2024-07,Information Science,,keywords,train
+DOC-0096,document_0096.txt,Water Quality Classification,Om Shetty; Vivaan Joshi; Tara Verma,2024-07,Information Science,"water quality, machine learning, environment",,train
+DOC-0097,document_0097.txt,,Manav Desai; Harsh Khan; Tanvi Bose,2024-07,Computer Science,"IoT, waste management, route optimisation",title,train
+DOC-0098,document_0098.txt,An Evaluation of assistive navigation prototype,Kabir Reddy,2025-12-03,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0099,document_0099.txt,Solar Power Output Estimation Using a Data-Driven Approach,Arjun Menon; Ishita Joshi,2025-12-03,Information Science,"renewable energy, solar power, forecasting",,train
+DOC-0100,document_0100.txt,Design and Assessment of library resource recommendation,Rohan D'Souza; Manav Khan; Vivaan Das,2024-07-15,,"recommendation systems, information retrieval, ranking",department,train
+DOC-0101,document_0101.txt,Crop Disease Detection,Neel Naidu; Suhana Verma; Nisha Sharma,2024-07,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0102,document_0102.txt,Urban Traffic Flow Forecasting — A Prototype Study,Aarav Fernandes; Kiara Shetty; Ibrahim Patel; Zoya Pillai,2025-12-03,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0103,document_0103.txt,An Evaluation of low-cost air quality monitoring,Tanvi Sharma; Kavya Bose,2024-07,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0104,document_0104.txt,Campus Energy Analytics Using a Data-Driven Approach,Nisha Ghosh,,Data Science,"energy efficiency, sustainability, building analytics",date,train
+DOC-0105,document_0105.txt,Design and Assessment of student internship experience,Aarav Mehta; Zoya Bose,2025-12-03,AIML,"internship, software development, teamwork",,train
+DOC-0106,document_0106.txt,Water Quality Classification,Suhana Menon; Reyansh Reddy,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0107,document_0107.txt,Smart Waste Collection — A Prototype Study,Farhan Nair; Vivaan Chatterjee,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0108,document_0108.txt,An Evaluation of assistive navigation prototype,Manav Sharma; Ishita Shetty,2025-12-03,,"accessibility, mobile computing, navigation",department,train
+DOC-0109,document_0109.txt,Solar Power Output Estimation Using a Data-Driven Approach,Yash Saxena; Ira Iyer; Kiara Ghosh,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0110,document_0110.txt,Design and Assessment of library resource recommendation,Suhana Malhotra; Pooja Malhotra; Meera Chatterjee; Ishita D'Souza,2025-12-03,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0111,document_0111.txt,Crop Disease Detection,Mira Desai; Arjun Sharma; Suhana Bose; Rohan Mehta,2025-12-03,Data Science,"computer vision, crop disease, agriculture",,train
+DOC-0112,document_0112.txt,Urban Traffic Flow Forecasting — A Prototype Study,Mira Malhotra; Harsh Sharma; Sana Reddy,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0113,document_0113.txt,An Evaluation of low-cost air quality monitoring,Dev Das; Aisha Fernandes,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0114,document_0114.txt,Campus Energy Analytics Using a Data-Driven Approach,Farhan Verma,,AIML,"energy efficiency, sustainability, building analytics",date,train
+DOC-0115,document_0115.txt,Design and Assessment of student internship experience,Ibrahim Bose; Pranav Verma; Rohan Patel; Manav Das,2024-07,Information Science,"internship, software development, teamwork",,train
+DOC-0116,document_0116.txt,Water Quality Classification,,2024-07,AIML,"water quality, machine learning, environment",authors,train
+DOC-0117,document_0117.txt,Smart Waste Collection — A Prototype Study,Sana Naidu; Meera D'Souza; Farhan Khan,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0118,document_0118.txt,An Evaluation of assistive navigation prototype,Nisha Fernandes; Aisha Bose,2025-12-03,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0119,document_0119.txt,Solar Power Output Estimation Using a Data-Driven Approach,Pooja Rao; Suhana Malhotra,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0120,document_0120.txt,Design and Assessment of library resource recommendation,Arjun Fernandes,,Data Science,"recommendation systems, information retrieval, ranking",date,train
+DOC-0121,document_0121.txt,Crop Disease Detection,Neel Sharma,2024-07,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0122,document_0122.txt,Urban Traffic Flow Forecasting — A Prototype Study,Rohan Bhat; Reyansh Desai; Suhana Pillai,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0123,document_0123.txt,An Evaluation of low-cost air quality monitoring,Kiara Das,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0124,document_0124.txt,Campus Energy Analytics Using a Data-Driven Approach,,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",authors,train
+DOC-0125,document_0125.txt,Design and Assessment of student internship experience,Ananya Khan; Neel Sharma; Aditya Rao,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0126,document_0126.txt,Water Quality Classification,Aisha Saxena,2024-07-15,Information Science,"water quality, machine learning, environment",,train
+DOC-0127,document_0127.txt,Smart Waste Collection — A Prototype Study,Sana Reddy; Vivaan Sharma; Rohan Patel; Pooja Bhat,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0128,document_0128.txt,An Evaluation of assistive navigation prototype,Kabir Desai; Rohan Patel,,Information Science,"accessibility, mobile computing, navigation",date,train
+DOC-0129,document_0129.txt,Solar Power Output Estimation Using a Data-Driven Approach,Mira Mehta,2024-07-15,Computer Science,"renewable energy, solar power, forecasting",,train
+DOC-0130,document_0130.txt,Design and Assessment of library resource recommendation,Kavya Ghosh; Farhan Kulkarni; Yash Chatterjee,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0131,document_0131.txt,Crop Disease Detection,Pooja Bhat; Manav Nair,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0132,document_0132.txt,Urban Traffic Flow Forecasting — A Prototype Study,,2024-07-15,Mechanical Engineering,"time series, traffic prediction, smart city",authors,train
+DOC-0133,document_0133.txt,An Evaluation of low-cost air quality monitoring,Diya Chatterjee; Saira Sharma; Neel Verma,2025-12-03,Electronics and Communication,,keywords,train
+DOC-0134,document_0134.txt,Campus Energy Analytics Using a Data-Driven Approach,Aditya Menon; Suhana Chatterjee,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0135,document_0135.txt,Design and Assessment of student internship experience,Arjun Fernandes; Kavya Menon; Aditya Verma; Ishita Das,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0136,document_0136.txt,Water Quality Classification,,2024-07-15,AIML,"water quality, machine learning, environment",authors,train
+DOC-0137,document_0137.txt,Smart Waste Collection — A Prototype Study,Meera Khan; Reyansh Kulkarni,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0138,document_0138.txt,An Evaluation of assistive navigation prototype,Dev Mehta; Fatima Iyer; Reyansh Rao; Pooja Menon,2024-07-15,Data Science,"accessibility, mobile computing, navigation",,train
+DOC-0139,document_0139.txt,Solar Power Output Estimation Using a Data-Driven Approach,Yash Joshi,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0140,document_0140.txt,Design and Assessment of library resource recommendation,Pooja Nair; Saira Khan,2025-12-03,Data Science,,keywords,train
+DOC-0141,document_0141.txt,Crop Disease Detection,Kiara Nair; Reyansh Mehta; Farhan Reddy; Aarav Bose,2024-07-15,Information Science,"computer vision, crop disease, agriculture",,train
+DOC-0142,document_0142.txt,Urban Traffic Flow Forecasting — A Prototype Study,Farhan Iyer; Ibrahim Nair; Zoya Sharma,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0143,document_0143.txt,An Evaluation of low-cost air quality monitoring,Yash Sharma; Rohan Fernandes,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0144,document_0144.txt,Campus Energy Analytics Using a Data-Driven Approach,,2025-12-03,Information Science,"energy efficiency, sustainability, building analytics",authors,train
+DOC-0145,document_0145.txt,Design and Assessment of student internship experience,Ananya Ghosh; Harsh Fernandes,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0146,document_0146.txt,Water Quality Classification,Zoya Rao; Aditya Das,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0147,document_0147.txt,Smart Waste Collection — A Prototype Study,Neel Iyer; Diya D'Souza,2024-07-15,AIML,"IoT, waste management, route optimisation",,train
+DOC-0148,document_0148.txt,An Evaluation of assistive navigation prototype,,2024-07-15,Information Science,"accessibility, mobile computing, navigation",authors,train
+DOC-0149,document_0149.txt,Solar Power Output Estimation Using a Data-Driven Approach,Pranav Shetty; Ibrahim Desai; Tara Sharma,2024-07,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0150,document_0150.txt,Design and Assessment of library resource recommendation,Zoya Nair; Suhana Kapoor; Neel Reddy,2024-07-15,Mechanical Engineering,"recommendation systems, information retrieval, ranking",,train
+DOC-0151,document_0151.txt,Crop Disease Detection,Suhana Rao,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0152,document_0152.txt,Urban Traffic Flow Forecasting — A Prototype Study,,2024-07-15,,"time series, traffic prediction, smart city",authors; department,train
+DOC-0153,document_0153.txt,An Evaluation of low-cost air quality monitoring,Yash Malhotra; Ishita Kulkarni; Dev Ghosh,2025-12-03,Data Science,"IoT, sensors, air quality, embedded systems",,train
+DOC-0154,document_0154.txt,Campus Energy Analytics Using a Data-Driven Approach,Tanvi Menon; Arjun Nair,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0155,document_0155.txt,Design and Assessment of student internship experience,Rohan Desai; Harsh Naidu,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0156,document_0156.txt,Water Quality Classification,Meera Kulkarni; Nisha Sharma; Reyansh Kapoor; Rohan Bhat,,AIML,"water quality, machine learning, environment",date,train
+DOC-0157,document_0157.txt,Smart Waste Collection — A Prototype Study,Pranav Naidu; Aisha Shetty; Vivaan Kapoor; Ira Saxena,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0158,document_0158.txt,An Evaluation of assistive navigation prototype,Rohan Menon; Vivaan Nair,2024-07,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0159,document_0159.txt,Solar Power Output Estimation Using a Data-Driven Approach,Ananya Desai; Tara Sharma,2024-07-15,Information Science,"renewable energy, solar power, forecasting",,train
+DOC-0160,document_0160.txt,Design and Assessment of library resource recommendation,,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",authors,train
+DOC-0161,document_0161.txt,Crop Disease Detection,Om Kulkarni; Vivaan Khan; Sana Mehta,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0162,document_0162.txt,Urban Traffic Flow Forecasting — A Prototype Study,Aarav Khan; Saira Shetty; Tanvi Shetty,2024-07,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0163,document_0163.txt,An Evaluation of low-cost air quality monitoring,Yash Reddy; Harsh Bose; Ananya Shetty,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0164,document_0164.txt,Campus Energy Analytics Using a Data-Driven Approach,,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",authors,train
+DOC-0165,document_0165.txt,Design and Assessment of student internship experience,Ibrahim Joshi; Harsh Reddy; Vivaan Desai,2025-12-03,Electronics and Communication,"internship, software development, teamwork",,train
+DOC-0166,document_0166.txt,Water Quality Classification,Yash Kapoor; Reyansh Menon,2024-07,AIML,"water quality, machine learning, environment",,train
+DOC-0167,document_0167.txt,Smart Waste Collection — A Prototype Study,Suhana Patel,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0168,document_0168.txt,An Evaluation of assistive navigation prototype,Nisha Iyer; Vivaan Kulkarni; Aisha Nair,,Electronics and Communication,"accessibility, mobile computing, navigation",date,train
+DOC-0169,document_0169.txt,Solar Power Output Estimation Using a Data-Driven Approach,Pranav Pillai; Manav Menon,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0170,document_0170.txt,Design and Assessment of library resource recommendation,Ishita Nair; Sana Mehta; Arjun Chatterjee; Arjun Malhotra,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0171,document_0171.txt,Crop Disease Detection,Diya Iyer; Zoya Ghosh,,Electronics and Communication,"computer vision, crop disease, agriculture",date,train
+DOC-0172,document_0172.txt,Urban Traffic Flow Forecasting — A Prototype Study,Neel Ghosh,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0173,document_0173.txt,An Evaluation of low-cost air quality monitoring,Nisha Mehta; Kabir Menon; Aisha Saxena,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0174,document_0174.txt,Campus Energy Analytics Using a Data-Driven Approach,Nisha Desai; Neel Joshi; Kabir Naidu; Vivaan Joshi,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0175,document_0175.txt,Design and Assessment of student internship experience,Kavya Nair; Meera Chatterjee; Rahul Bhat,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0176,document_0176.txt,Water Quality Classification,,2024-07-15,AIML,"water quality, machine learning, environment",authors,train
+DOC-0177,document_0177.txt,Smart Waste Collection — A Prototype Study,Nisha Rao; Harsh Verma; Harsh Khan,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0178,document_0178.txt,An Evaluation of assistive navigation prototype,Kiara Khan; Vivaan Bhat; Pooja Naidu,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0179,document_0179.txt,Solar Power Output Estimation Using a Data-Driven Approach,Arjun Menon; Om Menon; Fatima Kulkarni,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0180,document_0180.txt,Design and Assessment of library resource recommendation,Aditya Kapoor; Saira Bose; Mira Patel,2024-07-15,,"recommendation systems, information retrieval, ranking",department,train
+DOC-0181,document_0181.txt,Crop Disease Detection,Kiara Reddy; Ananya Rao; Aarav Verma,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0182,document_0182.txt,Urban Traffic Flow Forecasting — A Prototype Study,Ananya D'Souza; Aarav Shetty,2025-12-03,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0183,document_0183.txt,An Evaluation of low-cost air quality monitoring,Kabir Iyer; Tanvi Bose; Yash Menon,2025-12-03,Information Science,"IoT, sensors, air quality, embedded systems",,train
+DOC-0184,document_0184.txt,Campus Energy Analytics Using a Data-Driven Approach,Ananya Das,2024-07-15,Computer Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0185,document_0185.txt,Design and Assessment of student internship experience,Suhana Shetty; Farhan Mehta; Rohan Desai,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0186,document_0186.txt,Water Quality Classification,Ibrahim Mehta; Sana D'Souza; Meera Ghosh,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0187,document_0187.txt,Smart Waste Collection — A Prototype Study,Harsh Chatterjee; Yash Ghosh; Harsh Naidu,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0188,document_0188.txt,An Evaluation of assistive navigation prototype,Mira Das,2024-07-15,,"accessibility, mobile computing, navigation",department,train
+DOC-0189,document_0189.txt,Solar Power Output Estimation Using a Data-Driven Approach,Kavya Iyer; Harsh Naidu; Yash D'Souza,2024-07-15,Mechanical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0190,document_0190.txt,Design and Assessment of library resource recommendation,Manav Ghosh; Diya Naidu,,Data Science,"recommendation systems, information retrieval, ranking",date,train
+DOC-0191,document_0191.txt,Crop Disease Detection,Farhan Iyer; Saira Desai; Zoya Kulkarni,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0192,document_0192.txt,Urban Traffic Flow Forecasting — A Prototype Study,Kabir Das; Aditya Saxena; Kavya Das,2024-07-15,Information Science,,keywords,train
+DOC-0193,document_0193.txt,An Evaluation of low-cost air quality monitoring,Ishita Iyer; Vivaan Joshi,2024-07,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0194,document_0194.txt,,Harsh Naidu; Aditya Rao,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",title,train
+DOC-0195,document_0195.txt,Design and Assessment of student internship experience,Pranav Nair; Yash Chatterjee,2024-07-15,Data Science,"internship, software development, teamwork",,train
+DOC-0196,document_0196.txt,Water Quality Classification,Saira Pillai; Yash Pillai; Farhan Iyer; Yash Verma,2024-07-15,AIML,,keywords,train
+DOC-0197,document_0197.txt,Smart Waste Collection — A Prototype Study,Rohan Saxena,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0198,document_0198.txt,An Evaluation of assistive navigation prototype,Farhan Khan,2024-07-15,Electronics and Communication,"accessibility, mobile computing, navigation",,train
+DOC-0199,document_0199.txt,Solar Power Output Estimation Using a Data-Driven Approach,Mira Ghosh,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0200,document_0200.txt,Design and Assessment of library resource recommendation,,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",authors,train
+DOC-0201,document_0201.txt,Crop Disease Detection,Manav Kapoor; Ira Khan,2024-07,Electrical Engineering,"computer vision, crop disease, agriculture",,train
+DOC-0202,document_0202.txt,Urban Traffic Flow Forecasting — A Prototype Study,Harsh D'Souza; Rohan Das; Meera Pillai,2024-07,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0203,document_0203.txt,An Evaluation of low-cost air quality monitoring,Diya Sharma; Saira Rao; Pranav Joshi,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0204,document_0204.txt,Campus Energy Analytics Using a Data-Driven Approach,Mira Das; Manav Kulkarni; Yash Saxena,2024-07-15,Computer Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0205,document_0205.txt,Design and Assessment of student internship experience,Kabir Das,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0206,document_0206.txt,Water Quality Classification,Kabir Kulkarni; Aisha Pillai,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0207,document_0207.txt,Smart Waste Collection — A Prototype Study,Aisha Naidu; Manav Bhat; Mira Malhotra,2024-07-15,Mechanical Engineering,"IoT, waste management, route optimisation",,train
+DOC-0208,document_0208.txt,An Evaluation of assistive navigation prototype,Neel Mehta,,Information Science,"accessibility, mobile computing, navigation",date,train
+DOC-0209,document_0209.txt,Solar Power Output Estimation Using a Data-Driven Approach,Tara Das; Nisha Menon; Suhana Menon; Kiara Pillai,2024-07-15,Electrical Engineering,,keywords,train
+DOC-0210,document_0210.txt,Design and Assessment of library resource recommendation,Kiara Pillai,2024-07-15,Electrical Engineering,"recommendation systems, information retrieval, ranking",,train
+DOC-0211,document_0211.txt,Crop Disease Detection,Rahul D'Souza; Aditya Chatterjee,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0212,document_0212.txt,Urban Traffic Flow Forecasting — A Prototype Study,Neel Naidu; Aarav Chatterjee; Pooja Joshi; Rahul Kulkarni,2024-07-15,Computer Science,,keywords,train
+DOC-0213,document_0213.txt,An Evaluation of low-cost air quality monitoring,Pranav Das,2024-07-15,Information Science,"IoT, sensors, air quality, embedded systems",,train
+DOC-0214,document_0214.txt,Campus Energy Analytics Using a Data-Driven Approach,Tanvi Patel; Farhan Saxena; Yash Pillai; Kiara Das,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0215,document_0215.txt,Design and Assessment of student internship experience,Pranav Shetty; Ishita Reddy,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0216,document_0216.txt,Water Quality Classification,Saira Patel; Ananya Pillai; Tara Bhat,2024-07-15,Computer Science,"water quality, machine learning, environment",,train
+DOC-0217,document_0217.txt,Smart Waste Collection — A Prototype Study,Tanvi Pillai,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0218,document_0218.txt,An Evaluation of assistive navigation prototype,Kiara Nair; Aditya Chatterjee,2025-12-03,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0219,document_0219.txt,Solar Power Output Estimation Using a Data-Driven Approach,Mira Pillai; Rohan Nair; Ananya Pillai; Reyansh Chatterjee,2024-07-15,Information Science,"renewable energy, solar power, forecasting",,train
+DOC-0220,document_0220.txt,Design and Assessment of library resource recommendation,Aarav Iyer; Aditya Mehta,2024-07-15,Data Science,,keywords,train
+DOC-0221,document_0221.txt,Crop Disease Detection,Saira Verma; Tanvi Saxena,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0222,document_0222.txt,Urban Traffic Flow Forecasting — A Prototype Study,Ibrahim Khan,2024-07,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0223,document_0223.txt,An Evaluation of low-cost air quality monitoring,Arjun Das,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0224,document_0224.txt,Campus Energy Analytics Using a Data-Driven Approach,Suhana Kulkarni; Farhan Khan; Ibrahim Chatterjee,,Data Science,"energy efficiency, sustainability, building analytics",date,train
+DOC-0225,document_0225.txt,Design and Assessment of student internship experience,Zoya Iyer,2024-07-15,AIML,"internship, software development, teamwork",,train
+DOC-0226,document_0226.txt,Water Quality Classification,Mira Naidu; Aarav Rao; Arjun Joshi; Aditya Khan,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0227,document_0227.txt,Smart Waste Collection — A Prototype Study,Reyansh Kulkarni,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0228,document_0228.txt,An Evaluation of assistive navigation prototype,Meera Naidu; Saira D'Souza,2024-07-15,,,department; keywords,train
+DOC-0229,document_0229.txt,Solar Power Output Estimation Using a Data-Driven Approach,Kiara Desai; Suhana D'Souza,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0230,document_0230.txt,Design and Assessment of library resource recommendation,Rahul Bhat; Reyansh Joshi; Kavya Pillai,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0231,document_0231.txt,Crop Disease Detection,Mira Bhat; Rahul Shetty,2025-12-03,Computer Science,"computer vision, crop disease, agriculture",,train
+DOC-0232,document_0232.txt,Urban Traffic Flow Forecasting — A Prototype Study,,2025-12-03,Computer Science,"time series, traffic prediction, smart city",authors,train
+DOC-0233,document_0233.txt,An Evaluation of low-cost air quality monitoring,Zoya Mehta; Suhana Bose; Om Verma,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0234,document_0234.txt,Campus Energy Analytics Using a Data-Driven Approach,Aditya Pillai; Ananya Iyer,2024-07-15,Information Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0235,document_0235.txt,Design and Assessment of student internship experience,Rohan Mehta,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0236,document_0236.txt,Water Quality Classification,Meera Malhotra; Yash Malhotra; Pranav D'Souza,,AIML,"water quality, machine learning, environment",date,train
+DOC-0237,document_0237.txt,Smart Waste Collection — A Prototype Study,Tara Sharma; Ananya Sharma; Om Desai,2024-07,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0238,document_0238.txt,An Evaluation of assistive navigation prototype,Aisha Naidu,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0239,document_0239.txt,Solar Power Output Estimation Using a Data-Driven Approach,Arjun Patel; Ibrahim Desai,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0240,document_0240.txt,Design and Assessment of library resource recommendation,Neel Iyer; Vivaan Nair; Meera Shetty; Yash Das,2024-07-15,,"recommendation systems, information retrieval, ranking",department,train
+DOC-0241,document_0241.txt,Crop Disease Detection,Pooja Patel; Vivaan Saxena,2024-07,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0242,document_0242.txt,Urban Traffic Flow Forecasting — A Prototype Study,Ira D'Souza; Rohan Verma,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0243,document_0243.txt,An Evaluation of low-cost air quality monitoring,Reyansh Verma; Pranav D'Souza; Nisha Verma; Rohan Sharma,2025-12-03,Information Science,"IoT, sensors, air quality, embedded systems",,train
+DOC-0244,document_0244.txt,Campus Energy Analytics Using a Data-Driven Approach,Tanvi Patel; Ishita Iyer,2025-12-03,,"energy efficiency, sustainability, building analytics",department,train
+DOC-0245,document_0245.txt,Design and Assessment of student internship experience,Rahul Pillai; Yash Patel,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0246,document_0246.txt,Water Quality Classification,Reyansh Patel; Zoya Desai; Arjun D'Souza; Manav Kapoor,2024-07-15,Mechanical Engineering,"water quality, machine learning, environment",,train
+DOC-0247,document_0247.txt,Smart Waste Collection — A Prototype Study,Neel Sharma; Dev Verma; Aditya Mehta,2025-12-03,Computer Science,,keywords,train
+DOC-0248,document_0248.txt,An Evaluation of assistive navigation prototype,Mira Das; Neel Menon; Kiara Menon,2025-12-03,Information Science,,keywords,train
+DOC-0249,document_0249.txt,Solar Power Output Estimation Using a Data-Driven Approach,Kavya Reddy; Meera D'Souza; Suhana Menon,2024-07-15,Mechanical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0250,document_0250.txt,Design and Assessment of library resource recommendation,Neel Menon,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0251,document_0251.txt,Crop Disease Detection,Ananya Malhotra; Kiara Mehta,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0252,document_0252.txt,Urban Traffic Flow Forecasting — A Prototype Study,,2025-12-03,Electronics and Communication,"time series, traffic prediction, smart city",authors,train
+DOC-0253,document_0253.txt,An Evaluation of low-cost air quality monitoring,Tara Sharma; Rahul Fernandes; Rohan Shetty; Neel Shetty,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0254,document_0254.txt,Campus Energy Analytics Using a Data-Driven Approach,Kavya Bhat; Zoya Joshi,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0255,document_0255.txt,Design and Assessment of student internship experience,Kavya Malhotra; Reyansh Sharma,2024-07-15,Electronics and Communication,"internship, software development, teamwork",,train
+DOC-0256,document_0256.txt,Water Quality Classification,,2024-07,AIML,"water quality, machine learning, environment",authors,train
+DOC-0257,document_0257.txt,Smart Waste Collection — A Prototype Study,Yash Kapoor,2024-07,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0258,document_0258.txt,An Evaluation of assistive navigation prototype,Ibrahim Reddy; Dev Rao; Yash Menon,2024-07-15,AIML,"accessibility, mobile computing, navigation",,train
+DOC-0259,document_0259.txt,Solar Power Output Estimation Using a Data-Driven Approach,Aditya D'Souza; Reyansh Malhotra; Vivaan Khan,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0260,document_0260.txt,Design and Assessment of library resource recommendation,Rohan Desai; Suhana Das; Tara Bose; Yash Naidu,,Data Science,"recommendation systems, information retrieval, ranking",date,train
+DOC-0261,document_0261.txt,Crop Disease Detection,Saira Desai; Zoya Nair; Harsh Sharma,2024-07-15,Computer Science,"computer vision, crop disease, agriculture",,train
+DOC-0262,document_0262.txt,Urban Traffic Flow Forecasting — A Prototype Study,Aarav Ghosh; Kabir Khan,2025-12-03,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0263,document_0263.txt,An Evaluation of low-cost air quality monitoring,Rahul Verma; Sana Reddy; Aarav Bhat,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0264,document_0264.txt,Campus Energy Analytics Using a Data-Driven Approach,Tara Desai; Zoya Bose; Aarav D'Souza,,Data Science,"energy efficiency, sustainability, building analytics",date,train
+DOC-0265,document_0265.txt,Design and Assessment of student internship experience,Kiara Menon; Pranav Kapoor; Ibrahim Fernandes; Om Iyer,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0266,document_0266.txt,Water Quality Classification,Ibrahim Bose,2024-07-15,AIML,"water quality, machine learning, environment",,train
+DOC-0267,document_0267.txt,Smart Waste Collection — A Prototype Study,Sana D'Souza; Ibrahim Malhotra; Nisha Joshi; Saira Chatterjee,2024-07,Electronics and Communication,"IoT, waste management, route optimisation",,train
+DOC-0268,document_0268.txt,An Evaluation of assistive navigation prototype,Yash Naidu; Suhana Malhotra,2024-07-15,,"accessibility, mobile computing, navigation",department,train
+DOC-0269,document_0269.txt,Solar Power Output Estimation Using a Data-Driven Approach,Zoya Malhotra; Mira Das; Aisha Chatterjee,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0270,document_0270.txt,Design and Assessment of library resource recommendation,Nisha D'Souza; Yash Bhat; Neel Joshi,2024-07-15,Electrical Engineering,"recommendation systems, information retrieval, ranking",,train
+DOC-0271,document_0271.txt,Crop Disease Detection,Neel Fernandes; Arjun Fernandes; Meera Das,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0272,document_0272.txt,Urban Traffic Flow Forecasting — A Prototype Study,Nisha Reddy; Aditya Sharma; Om Saxena; Arjun Desai,2024-07-15,Computer Science,,keywords,train
+DOC-0273,document_0273.txt,An Evaluation of low-cost air quality monitoring,Dev Das; Vivaan Nair; Suhana Bhat,2024-07-15,Electrical Engineering,"IoT, sensors, air quality, embedded systems",,train
+DOC-0274,document_0274.txt,Campus Energy Analytics Using a Data-Driven Approach,Saira D'Souza; Manav Kapoor; Fatima Kapoor; Kiara Mehta,2024-07,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0275,document_0275.txt,Design and Assessment of student internship experience,Dev Ghosh; Ira Kapoor,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0276,document_0276.txt,Water Quality Classification,Mira Malhotra,2024-07-15,Data Science,,keywords,train
+DOC-0277,document_0277.txt,Smart Waste Collection — A Prototype Study,Pooja Desai; Nisha Das; Rahul Kulkarni,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0278,document_0278.txt,An Evaluation of assistive navigation prototype,Pranav Chatterjee; Kavya Patel; Om Patel,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0279,document_0279.txt,Solar Power Output Estimation Using a Data-Driven Approach,Ibrahim Kapoor; Tanvi Menon,2025-12-03,Electronics and Communication,"renewable energy, solar power, forecasting",,train
+DOC-0280,document_0280.txt,Design and Assessment of library resource recommendation,Meera Naidu,2024-07-15,Data Science,,keywords,train
+DOC-0281,document_0281.txt,Crop Disease Detection,Yash Desai; Yash Saxena; Nisha Menon,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0282,document_0282.txt,Urban Traffic Flow Forecasting — A Prototype Study,Nisha Verma; Om Mehta; Mira Kapoor,2024-07-15,Mechanical Engineering,"time series, traffic prediction, smart city",,train
+DOC-0283,document_0283.txt,An Evaluation of low-cost air quality monitoring,Aditya Bose; Vivaan Chatterjee,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0284,document_0284.txt,Campus Energy Analytics Using a Data-Driven Approach,,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",authors,train
+DOC-0285,document_0285.txt,Design and Assessment of student internship experience,Manav Shetty; Nisha Malhotra; Vivaan Desai; Zoya Menon,2024-07-15,Electronics and Communication,"internship, software development, teamwork",,train
+DOC-0286,document_0286.txt,Water Quality Classification,Mira Pillai; Meera Iyer; Harsh Mehta; Dev Shetty,2024-07-15,AIML,"water quality, machine learning, environment",,train
+DOC-0287,document_0287.txt,Smart Waste Collection — A Prototype Study,Suhana Kulkarni,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0288,document_0288.txt,An Evaluation of assistive navigation prototype,Rahul Naidu,2024-07-15,Electronics and Communication,,keywords,train
+DOC-0289,document_0289.txt,Solar Power Output Estimation Using a Data-Driven Approach,Saira Bose; Yash Sharma; Pooja Saxena,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0290,document_0290.txt,Design and Assessment of library resource recommendation,Neel Joshi; Kiara Naidu; Tanvi Chatterjee,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0291,document_0291.txt,,Kabir Kulkarni; Vivaan Nair; Yash Das,2024-07-15,Information Science,"computer vision, crop disease, agriculture",title,train
+DOC-0292,document_0292.txt,Urban Traffic Flow Forecasting — A Prototype Study,Ishita D'Souza; Suhana Patel,2024-07-15,Computer Science,,keywords,train
+DOC-0293,document_0293.txt,An Evaluation of low-cost air quality monitoring,Neel Rao; Fatima Menon; Reyansh Patel; Dev Joshi,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0294,document_0294.txt,Campus Energy Analytics Using a Data-Driven Approach,Rahul Verma,2025-12-03,Electrical Engineering,"energy efficiency, sustainability, building analytics",,train
+DOC-0295,document_0295.txt,Design and Assessment of student internship experience,Dev Shetty; Kabir Fernandes,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0296,document_0296.txt,Water Quality Classification,Aisha Menon; Manav Bhat; Kavya Saxena; Tara Patel,,AIML,"water quality, machine learning, environment",date,train
+DOC-0297,document_0297.txt,Smart Waste Collection — A Prototype Study,Rahul Bose; Sana Kapoor; Reyansh Shetty,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0298,document_0298.txt,An Evaluation of assistive navigation prototype,Meera Joshi; Rohan Patel; Manav Ghosh; Mira Kulkarni,2025-12-03,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0299,document_0299.txt,Solar Power Output Estimation Using a Data-Driven Approach,Farhan Kulkarni,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0300,document_0300.txt,Design and Assessment of library resource recommendation,Nisha Das,2024-07,Electronics and Communication,,keywords,train
+DOC-0301,document_0301.txt,Crop Disease Detection,Aarav Menon; Nisha Das,2024-07,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0302,document_0302.txt,Urban Traffic Flow Forecasting — A Prototype Study,Manav Kulkarni; Pooja Patel,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0303,document_0303.txt,An Evaluation of low-cost air quality monitoring,Om Nair; Kabir Malhotra; Farhan Joshi,2024-07-15,Computer Science,"IoT, sensors, air quality, embedded systems",,train
+DOC-0304,document_0304.txt,Campus Energy Analytics Using a Data-Driven Approach,,2024-07-15,,"energy efficiency, sustainability, building analytics",authors; department,train
+DOC-0305,document_0305.txt,Design and Assessment of student internship experience,Vivaan Chatterjee; Ibrahim Rao; Kavya Rao,2025-12-03,Information Science,"internship, software development, teamwork",,train
+DOC-0306,document_0306.txt,Water Quality Classification,Neel Verma; Zoya Pillai,2024-07-15,Electronics and Communication,"water quality, machine learning, environment",,train
+DOC-0307,document_0307.txt,Smart Waste Collection — A Prototype Study,Manav Pillai; Aarav Chatterjee; Ibrahim Saxena,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0308,document_0308.txt,An Evaluation of assistive navigation prototype,Aarav Mehta; Tara Patel; Rahul Reddy,2024-07-15,,"accessibility, mobile computing, navigation",department,train
+DOC-0309,document_0309.txt,Solar Power Output Estimation Using a Data-Driven Approach,Manav Naidu; Diya Khan; Ibrahim Patel; Kabir Rao,2025-12-03,Computer Science,"renewable energy, solar power, forecasting",,train
+DOC-0310,document_0310.txt,Design and Assessment of library resource recommendation,Aarav Ghosh; Aisha Das; Suhana Patel; Aisha Verma,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0311,document_0311.txt,Crop Disease Detection,Meera Reddy,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0312,document_0312.txt,Urban Traffic Flow Forecasting — A Prototype Study,Tara Bhat,2024-07-15,Electrical Engineering,,keywords,train
+DOC-0313,document_0313.txt,An Evaluation of low-cost air quality monitoring,Ibrahim Mehta; Diya Kapoor,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0314,document_0314.txt,Campus Energy Analytics Using a Data-Driven Approach,Saira Iyer; Kabir Shetty,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0315,document_0315.txt,Design and Assessment of student internship experience,Harsh Verma; Diya Rao,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0316,document_0316.txt,Water Quality Classification,,2024-07-15,AIML,"water quality, machine learning, environment",authors,train
+DOC-0317,document_0317.txt,Smart Waste Collection — A Prototype Study,Suhana Menon; Reyansh Naidu; Meera Fernandes,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0318,document_0318.txt,An Evaluation of assistive navigation prototype,Diya Kulkarni; Tanvi Ghosh,2024-07-15,Computer Science,"accessibility, mobile computing, navigation",,train
+DOC-0319,document_0319.txt,Solar Power Output Estimation Using a Data-Driven Approach,Nisha Joshi; Tara Bose; Zoya Naidu,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0320,document_0320.txt,Design and Assessment of library resource recommendation,Reyansh Mehta,2024-07,,"recommendation systems, information retrieval, ranking",department,train
+DOC-0321,document_0321.txt,Crop Disease Detection,Kiara Rao; Pooja Nair; Dev Patel,2024-07,Electronics and Communication,"computer vision, crop disease, agriculture",,train
+DOC-0322,document_0322.txt,Urban Traffic Flow Forecasting — A Prototype Study,Farhan Chatterjee; Yash Kulkarni,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0323,document_0323.txt,An Evaluation of low-cost air quality monitoring,Rohan Das,,Electronics and Communication,"IoT, sensors, air quality, embedded systems",date,train
+DOC-0324,document_0324.txt,Campus Energy Analytics Using a Data-Driven Approach,Yash Patel,2024-07-15,Electrical Engineering,,keywords,train
+DOC-0325,document_0325.txt,Design and Assessment of student internship experience,Ishita Chatterjee,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0326,document_0326.txt,Water Quality Classification,Pranav Chatterjee; Vivaan Desai; Vivaan Menon; Reyansh Reddy,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0327,document_0327.txt,Smart Waste Collection — A Prototype Study,Om Kulkarni; Zoya Joshi,2025-12-03,Electronics and Communication,"IoT, waste management, route optimisation",,train
+DOC-0328,document_0328.txt,An Evaluation of assistive navigation prototype,Ibrahim D'Souza; Ishita Fernandes; Kavya Desai,2024-07-15,Information Science,,keywords,train
+DOC-0329,document_0329.txt,Solar Power Output Estimation Using a Data-Driven Approach,Dev Chatterjee; Om Nair; Kiara Kapoor; Ishita Verma,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0330,document_0330.txt,Design and Assessment of library resource recommendation,Ibrahim Malhotra; Diya Malhotra,2024-07-15,Mechanical Engineering,"recommendation systems, information retrieval, ranking",,train
+DOC-0331,document_0331.txt,Crop Disease Detection,Harsh Kulkarni; Dev Rao; Meera Bose,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0332,document_0332.txt,Urban Traffic Flow Forecasting — A Prototype Study,,2024-07-15,Computer Science,"time series, traffic prediction, smart city",authors,train
+DOC-0333,document_0333.txt,An Evaluation of low-cost air quality monitoring,Saira Shetty; Harsh Ghosh; Tara Nair; Tara Iyer,2024-07-15,Information Science,"IoT, sensors, air quality, embedded systems",,train
+DOC-0334,document_0334.txt,Campus Energy Analytics Using a Data-Driven Approach,Yash Das; Rahul Malhotra; Zoya Menon,2025-12-03,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0335,document_0335.txt,Design and Assessment of student internship experience,Om Saxena; Zoya Saxena,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0336,document_0336.txt,Water Quality Classification,Zoya Khan,2024-07-15,AIML,,keywords,train
+DOC-0337,document_0337.txt,Smart Waste Collection — A Prototype Study,Rahul Saxena; Nisha Menon; Ira Kulkarni,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0338,document_0338.txt,An Evaluation of assistive navigation prototype,Tanvi Bose,2025-12-03,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0339,document_0339.txt,Solar Power Output Estimation Using a Data-Driven Approach,Manav Reddy,2025-12-03,Data Science,"renewable energy, solar power, forecasting",,train
+DOC-0340,document_0340.txt,Design and Assessment of library resource recommendation,Rohan Kulkarni; Suhana Pillai,2024-07-15,Data Science,,keywords,train
+DOC-0341,document_0341.txt,Crop Disease Detection,Harsh Bose; Harsh Joshi; Reyansh Joshi,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0342,document_0342.txt,Urban Traffic Flow Forecasting — A Prototype Study,Ishita Sharma,,Electrical Engineering,"time series, traffic prediction, smart city",date,train
+DOC-0343,document_0343.txt,An Evaluation of low-cost air quality monitoring,Farhan Desai; Reyansh Sharma,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0344,document_0344.txt,Campus Energy Analytics Using a Data-Driven Approach,Mira Menon; Kiara Reddy,,Data Science,"energy efficiency, sustainability, building analytics",date,train
+DOC-0345,document_0345.txt,Design and Assessment of student internship experience,Vivaan Ghosh; Nisha Pillai; Ananya Chatterjee,2024-07,Mechanical Engineering,"internship, software development, teamwork",,train
+DOC-0346,document_0346.txt,Water Quality Classification,Fatima Shetty; Yash Chatterjee; Pooja Desai,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0347,document_0347.txt,Smart Waste Collection — A Prototype Study,Fatima Bhat; Kabir Sharma; Harsh Naidu,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0348,document_0348.txt,An Evaluation of assistive navigation prototype,Aditya Fernandes; Dev Chatterjee; Kavya Iyer; Om Verma,2024-07-15,,"accessibility, mobile computing, navigation",department,train
+DOC-0349,document_0349.txt,Solar Power Output Estimation Using a Data-Driven Approach,Suhana Menon; Diya Shetty,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0350,document_0350.txt,Design and Assessment of library resource recommendation,Kabir Chatterjee; Ishita Pillai; Pooja Bose; Saira Menon,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0351,document_0351.txt,Crop Disease Detection,Rahul Nair; Om Menon; Farhan Bose,2025-12-03,Electronics and Communication,"computer vision, crop disease, agriculture",,train
+DOC-0352,document_0352.txt,Urban Traffic Flow Forecasting — A Prototype Study,Dev Naidu; Arjun Pillai; Aditya D'Souza,,Computer Science,"time series, traffic prediction, smart city",date,train
+DOC-0353,document_0353.txt,An Evaluation of low-cost air quality monitoring,Aisha Naidu; Yash Bose; Aditya Ghosh,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0354,document_0354.txt,Campus Energy Analytics Using a Data-Driven Approach,Rahul Fernandes; Sana Bhat,2024-07-15,Electronics and Communication,"energy efficiency, sustainability, building analytics",,train
+DOC-0355,document_0355.txt,Design and Assessment of student internship experience,Aditya Kapoor; Ananya Bhat; Suhana Joshi; Neel Reddy,2024-07,Information Science,"internship, software development, teamwork",,train
+DOC-0356,document_0356.txt,Water Quality Classification,Aditya Ghosh; Vivaan Desai; Mira Das; Arjun Verma,2024-07-15,AIML,,keywords,train
+DOC-0357,document_0357.txt,Smart Waste Collection — A Prototype Study,Aarav Rao,2025-12-03,AIML,"IoT, waste management, route optimisation",,train
+DOC-0358,document_0358.txt,An Evaluation of assistive navigation prototype,Pranav Kapoor; Pooja Das,2024-07,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0359,document_0359.txt,Solar Power Output Estimation Using a Data-Driven Approach,Pranav Mehta; Pooja Nair; Fatima Ghosh,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0360,document_0360.txt,Design and Assessment of library resource recommendation,Aisha Patel; Neel Verma; Tanvi Reddy; Arjun Reddy,,Mechanical Engineering,"recommendation systems, information retrieval, ranking",date,train
+DOC-0361,document_0361.txt,Crop Disease Detection,Neel Das,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0362,document_0362.txt,Urban Traffic Flow Forecasting — A Prototype Study,Pranav Saxena; Nisha Rao,2024-07,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0363,document_0363.txt,An Evaluation of low-cost air quality monitoring,Meera Pillai; Nisha Khan,2025-12-03,Information Science,"IoT, sensors, air quality, embedded systems",,train
+DOC-0364,document_0364.txt,Campus Energy Analytics Using a Data-Driven Approach,Yash Rao; Ananya Bose; Kiara Shetty,2025-12-03,Data Science,,keywords,train
+DOC-0365,document_0365.txt,Design and Assessment of student internship experience,Vivaan Nair; Om Joshi; Aisha Nair,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0366,document_0366.txt,Water Quality Classification,Tanvi Naidu; Meera Khan; Diya Khan; Dev Menon,2025-12-03,Data Science,"water quality, machine learning, environment",,train
+DOC-0367,document_0367.txt,Smart Waste Collection — A Prototype Study,Ishita Iyer; Manav Chatterjee; Farhan Fernandes,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0368,document_0368.txt,An Evaluation of assistive navigation prototype,Reyansh Malhotra; Zoya Malhotra; Yash Saxena,2025-12-03,,"accessibility, mobile computing, navigation",department,train
+DOC-0369,document_0369.txt,Solar Power Output Estimation Using a Data-Driven Approach,Pranav Das; Neel Patel,2024-07-15,Electronics and Communication,"renewable energy, solar power, forecasting",,train
+DOC-0370,document_0370.txt,Design and Assessment of library resource recommendation,Aditya Saxena; Harsh Verma,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0371,document_0371.txt,Crop Disease Detection,Mira Rao; Mira Naidu; Aditya Bose; Kiara Naidu,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0372,document_0372.txt,Urban Traffic Flow Forecasting — A Prototype Study,Aditya Naidu; Nisha Shetty,2024-07-15,Electrical Engineering,,keywords,train
+DOC-0373,document_0373.txt,An Evaluation of low-cost air quality monitoring,Pranav Khan; Tara Rao,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0374,document_0374.txt,Campus Energy Analytics Using a Data-Driven Approach,Harsh Kulkarni; Meera Sharma,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0375,document_0375.txt,Design and Assessment of student internship experience,Kavya Bhat; Ibrahim Verma; Aisha Pillai,2025-12-03,Electrical Engineering,"internship, software development, teamwork",,train
+DOC-0376,document_0376.txt,Water Quality Classification,Meera Patel; Meera Khan; Vivaan Khan; Manav Reddy,,AIML,"water quality, machine learning, environment",date,train
+DOC-0377,document_0377.txt,Smart Waste Collection — A Prototype Study,Ira Menon; Aditya Desai; Meera Chatterjee,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0378,document_0378.txt,An Evaluation of assistive navigation prototype,Nisha Malhotra; Pooja Ghosh,2025-12-03,Electronics and Communication,"accessibility, mobile computing, navigation",,train
+DOC-0379,document_0379.txt,Solar Power Output Estimation Using a Data-Driven Approach,Kavya Mehta; Pranav Khan; Ibrahim Joshi; Ishita Saxena,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0380,document_0380.txt,Design and Assessment of library resource recommendation,,2024-07-15,Data Science,,authors; keywords,train
+DOC-0381,document_0381.txt,Crop Disease Detection,Ira Naidu,2025-12-03,Mechanical Engineering,"computer vision, crop disease, agriculture",,train
+DOC-0382,document_0382.txt,Urban Traffic Flow Forecasting — A Prototype Study,Reyansh Mehta; Kabir Malhotra; Saira D'Souza; Ananya Nair,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0383,document_0383.txt,An Evaluation of low-cost air quality monitoring,Aisha Mehta; Reyansh Kapoor; Kabir Reddy,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0384,document_0384.txt,Campus Energy Analytics Using a Data-Driven Approach,Nisha Chatterjee,2024-07-15,,"energy efficiency, sustainability, building analytics",department,train
+DOC-0385,document_0385.txt,Design and Assessment of student internship experience,Kabir Kulkarni; Reyansh Iyer,2025-12-03,Information Science,"internship, software development, teamwork",,train
+DOC-0386,document_0386.txt,Water Quality Classification,Mira D'Souza; Pranav Khan; Rohan Reddy,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0387,document_0387.txt,Smart Waste Collection — A Prototype Study,Reyansh Desai; Kiara Sharma; Rohan Desai,2025-12-03,AIML,"IoT, waste management, route optimisation",,train
+DOC-0388,document_0388.txt,,Aisha Joshi; Pooja Sharma; Kiara Malhotra; Pranav Khan,2025-12-03,Information Science,,title; keywords,train
+DOC-0389,document_0389.txt,Solar Power Output Estimation Using a Data-Driven Approach,Manav Reddy; Tanvi Iyer; Manav Kapoor; Nisha Khan,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0390,document_0390.txt,Design and Assessment of library resource recommendation,Suhana Bhat; Zoya Kapoor; Ananya Rao; Nisha Reddy,2025-12-03,Mechanical Engineering,"recommendation systems, information retrieval, ranking",,train
+DOC-0391,document_0391.txt,Crop Disease Detection,Aarav Verma,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0392,document_0392.txt,Urban Traffic Flow Forecasting — A Prototype Study,,2024-07-15,Computer Science,"time series, traffic prediction, smart city",authors,train
+DOC-0393,document_0393.txt,An Evaluation of low-cost air quality monitoring,Reyansh Rao; Pooja Joshi,2024-07-15,Mechanical Engineering,"IoT, sensors, air quality, embedded systems",,train
+DOC-0394,document_0394.txt,Campus Energy Analytics Using a Data-Driven Approach,Ishita Iyer; Pranav Mehta; Saira Naidu,2025-12-03,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0395,document_0395.txt,Design and Assessment of student internship experience,Dev Reddy; Aarav Malhotra; Om Desai,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0396,document_0396.txt,Water Quality Classification,Ananya Khan; Ananya Malhotra; Vivaan Kapoor; Aisha Bose,2024-07,Information Science,,keywords,train
+DOC-0397,document_0397.txt,Smart Waste Collection — A Prototype Study,Reyansh Menon; Kabir Mehta,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0398,document_0398.txt,An Evaluation of assistive navigation prototype,Diya D'Souza; Suhana Mehta; Diya Fernandes,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0399,document_0399.txt,Solar Power Output Estimation Using a Data-Driven Approach,Rahul Nair; Farhan Bhat; Suhana Verma; Om Khan,2024-07-15,AIML,"renewable energy, solar power, forecasting",,train
+DOC-0400,document_0400.txt,Design and Assessment of library resource recommendation,Kiara Pillai; Meera Naidu; Aditya Desai,2024-07,,"recommendation systems, information retrieval, ranking",department,train
+DOC-0401,document_0401.txt,Crop Disease Detection,Meera Ghosh; Ira Joshi,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0402,document_0402.txt,Urban Traffic Flow Forecasting — A Prototype Study,Ishita Malhotra; Aisha Bhat,2024-07-15,AIML,"time series, traffic prediction, smart city",,train
+DOC-0403,document_0403.txt,An Evaluation of low-cost air quality monitoring,Arjun Chatterjee; Yash Pillai; Ira Das; Sana Naidu,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0404,document_0404.txt,Campus Energy Analytics Using a Data-Driven Approach,Nisha Das; Meera D'Souza; Ananya Ghosh,2024-07,Data Science,,keywords,train
+DOC-0405,document_0405.txt,Design and Assessment of student internship experience,Pranav Naidu; Neel Patel; Farhan Kulkarni,2024-07-15,Electrical Engineering,"internship, software development, teamwork",,train
+DOC-0406,document_0406.txt,Water Quality Classification,Saira Das; Ira Khan,2024-07-15,AIML,"water quality, machine learning, environment",,train
+DOC-0407,document_0407.txt,Smart Waste Collection — A Prototype Study,Ishita Malhotra,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0408,document_0408.txt,An Evaluation of assistive navigation prototype,Kabir Naidu; Ibrahim Pillai; Fatima Naidu,2024-07-15,Data Science,,keywords,train
+DOC-0409,document_0409.txt,Solar Power Output Estimation Using a Data-Driven Approach,Pooja Menon; Om Naidu,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0410,document_0410.txt,Design and Assessment of library resource recommendation,Neel Joshi; Yash Shetty; Fatima Das; Diya Pillai,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0411,document_0411.txt,Crop Disease Detection,Aditya Reddy; Kabir Bose,2024-07-15,Computer Science,"computer vision, crop disease, agriculture",,train
+DOC-0412,document_0412.txt,Urban Traffic Flow Forecasting — A Prototype Study,Nisha Mehta; Tara Rao; Arjun Reddy; Rahul Joshi,,Computer Science,"time series, traffic prediction, smart city",date,train
+DOC-0413,document_0413.txt,An Evaluation of low-cost air quality monitoring,Rahul Das; Ananya Verma,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0414,document_0414.txt,Campus Energy Analytics Using a Data-Driven Approach,Ibrahim Verma; Mira Ghosh; Aisha Naidu; Zoya Das,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0415,document_0415.txt,Design and Assessment of student internship experience,Diya Kapoor; Pooja Naidu; Dev Patel; Kabir Chatterjee,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0416,document_0416.txt,Water Quality Classification,Dev Rao; Farhan Reddy; Rohan Kapoor,2024-07-15,AIML,"water quality, machine learning, environment",,train
+DOC-0417,document_0417.txt,Smart Waste Collection — A Prototype Study,Aditya Kapoor; Ira Naidu,2024-07,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0418,document_0418.txt,An Evaluation of assistive navigation prototype,Rahul D'Souza; Aditya Mehta; Manav Bhat,,Information Science,"accessibility, mobile computing, navigation",date,train
+DOC-0419,document_0419.txt,Solar Power Output Estimation Using a Data-Driven Approach,Aisha Bose; Neel Sharma,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0420,document_0420.txt,Design and Assessment of library resource recommendation,Rohan Chatterjee; Ishita Bose; Manav D'Souza,2024-07-15,,"recommendation systems, information retrieval, ranking",department,train
+DOC-0421,document_0421.txt,Crop Disease Detection,Vivaan Rao,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0422,document_0422.txt,Urban Traffic Flow Forecasting — A Prototype Study,Aisha Kapoor; Neel Sharma,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0423,document_0423.txt,An Evaluation of low-cost air quality monitoring,Vivaan Fernandes; Aisha Kapoor; Vivaan Kulkarni; Yash D'Souza,2024-07-15,Computer Science,"IoT, sensors, air quality, embedded systems",,train
+DOC-0424,document_0424.txt,Campus Energy Analytics Using a Data-Driven Approach,,2025-12-03,Data Science,"energy efficiency, sustainability, building analytics",authors,train
+DOC-0425,document_0425.txt,Design and Assessment of student internship experience,Tara Shetty; Om D'Souza,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0426,document_0426.txt,Water Quality Classification,Dev Khan; Kiara Khan; Ira Pillai; Ishita Shetty,2024-07-15,Electrical Engineering,"water quality, machine learning, environment",,train
+DOC-0427,document_0427.txt,Smart Waste Collection — A Prototype Study,Tanvi Naidu; Pooja Patel,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0428,document_0428.txt,An Evaluation of assistive navigation prototype,Suhana Chatterjee; Ibrahim Ghosh,,Information Science,"accessibility, mobile computing, navigation",date,train
+DOC-0429,document_0429.txt,Solar Power Output Estimation Using a Data-Driven Approach,Rahul Kulkarni; Aarav Mehta; Ira Reddy,2024-07-15,Information Science,"renewable energy, solar power, forecasting",,train
+DOC-0430,document_0430.txt,Design and Assessment of library resource recommendation,Tanvi Bose; Arjun Mehta,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0431,document_0431.txt,Crop Disease Detection,Pranav Kapoor; Reyansh Naidu,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0432,document_0432.txt,Urban Traffic Flow Forecasting — A Prototype Study,Saira Desai; Pranav Shetty,,Computer Science,"time series, traffic prediction, smart city",date,train
+DOC-0433,document_0433.txt,An Evaluation of low-cost air quality monitoring,Ira Kulkarni; Farhan Desai,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0434,document_0434.txt,Campus Energy Analytics Using a Data-Driven Approach,Reyansh Kulkarni,2025-12-03,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0435,document_0435.txt,Design and Assessment of student internship experience,Neel Pillai; Nisha Menon,2025-12-03,Data Science,"internship, software development, teamwork",,train
+DOC-0436,document_0436.txt,Water Quality Classification,Zoya Patel; Ananya Joshi,2024-07-15,AIML,"water quality, machine learning, environment",,train
+DOC-0437,document_0437.txt,Smart Waste Collection — A Prototype Study,Vivaan Reddy; Kabir Reddy; Arjun Bose; Vivaan Das,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0438,document_0438.txt,An Evaluation of assistive navigation prototype,Kabir Reddy; Yash Sharma; Om Bose,2024-07-15,AIML,"accessibility, mobile computing, navigation",,train
+DOC-0439,document_0439.txt,Solar Power Output Estimation Using a Data-Driven Approach,Ira Kulkarni; Tanvi Reddy; Aarav Patel,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0440,document_0440.txt,Design and Assessment of library resource recommendation,Fatima Reddy; Ishita Shetty,2024-07-15,,"recommendation systems, information retrieval, ranking",department,train
+DOC-0441,document_0441.txt,Crop Disease Detection,Yash Verma; Aisha Bhat,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0442,document_0442.txt,Urban Traffic Flow Forecasting — A Prototype Study,Aisha Nair,2024-07,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0443,document_0443.txt,An Evaluation of low-cost air quality monitoring,Mira Sharma; Harsh Kulkarni; Tanvi Rao,2024-07,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0444,document_0444.txt,Campus Energy Analytics Using a Data-Driven Approach,Tanvi Desai; Mira Mehta; Fatima Joshi,,Computer Science,"energy efficiency, sustainability, building analytics",date,train
+DOC-0445,document_0445.txt,Design and Assessment of student internship experience,Harsh Khan; Suhana Mehta; Pranav Sharma,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0446,document_0446.txt,Water Quality Classification,Tara D'Souza; Neel Kulkarni,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0447,document_0447.txt,Smart Waste Collection — A Prototype Study,Reyansh Sharma; Yash Rao,2024-07-15,Information Science,"IoT, waste management, route optimisation",,train
+DOC-0448,document_0448.txt,An Evaluation of assistive navigation prototype,Farhan Kapoor; Mira Sharma; Ananya Joshi,2025-12-03,,"accessibility, mobile computing, navigation",department,train
+DOC-0449,document_0449.txt,Solar Power Output Estimation Using a Data-Driven Approach,Aarav Rao; Aisha Joshi,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0450,document_0450.txt,Design and Assessment of library resource recommendation,Suhana Mehta,2024-07-15,Electrical Engineering,"recommendation systems, information retrieval, ranking",,train
+DOC-0451,document_0451.txt,Crop Disease Detection,Kavya Mehta; Harsh Verma,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0452,document_0452.txt,Urban Traffic Flow Forecasting — A Prototype Study,Harsh Sharma; Pooja D'Souza,2024-07-15,Computer Science,,keywords,train
+DOC-0453,document_0453.txt,An Evaluation of low-cost air quality monitoring,Tara Chatterjee,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0454,document_0454.txt,Campus Energy Analytics Using a Data-Driven Approach,Ira Mehta,2025-12-03,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0455,document_0455.txt,Design and Assessment of student internship experience,Suhana Verma,2025-12-03,Information Science,"internship, software development, teamwork",,train
+DOC-0456,document_0456.txt,Water Quality Classification,Harsh Desai; Ira Naidu; Harsh Malhotra,2024-07-15,AIML,,keywords,train
+DOC-0457,document_0457.txt,Smart Waste Collection — A Prototype Study,Ibrahim Fernandes; Tara Saxena; Ibrahim Rao; Diya Menon,2024-07,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0458,document_0458.txt,An Evaluation of assistive navigation prototype,Harsh Ghosh; Dev Verma; Arjun Naidu; Rohan Kapoor,2025-12-03,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0459,document_0459.txt,Solar Power Output Estimation Using a Data-Driven Approach,Sana Joshi; Zoya Chatterjee; Ishita Fernandes; Dev Rao,2024-07-15,Information Science,"renewable energy, solar power, forecasting",,train
+DOC-0460,document_0460.txt,Design and Assessment of library resource recommendation,Mira Joshi; Ira D'Souza,2024-07-15,Data Science,,keywords,train
+DOC-0461,document_0461.txt,Crop Disease Detection,Saira Reddy; Sana Naidu; Nisha D'Souza,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0462,document_0462.txt,Urban Traffic Flow Forecasting — A Prototype Study,Ibrahim Kulkarni; Aisha Chatterjee; Arjun Rao,2025-12-03,Information Science,"time series, traffic prediction, smart city",,train
+DOC-0463,document_0463.txt,An Evaluation of low-cost air quality monitoring,Ira Kapoor; Rohan Menon; Rahul Sharma,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0464,document_0464.txt,Campus Energy Analytics Using a Data-Driven Approach,Yash Naidu; Suhana Patel,2024-07-15,,"energy efficiency, sustainability, building analytics",department,train
+DOC-0465,document_0465.txt,Design and Assessment of student internship experience,Rahul Menon; Reyansh Khan; Rahul Shetty,2025-12-03,Electrical Engineering,"internship, software development, teamwork",,train
+DOC-0466,document_0466.txt,Water Quality Classification,Pooja Bose; Manav Saxena,2024-07-15,AIML,"water quality, machine learning, environment",,train
+DOC-0467,document_0467.txt,Smart Waste Collection — A Prototype Study,Kabir Ghosh; Dev Bhat; Yash Das,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0468,document_0468.txt,An Evaluation of assistive navigation prototype,Yash Kapoor,2024-07-15,Data Science,,keywords,train
+DOC-0469,document_0469.txt,Solar Power Output Estimation Using a Data-Driven Approach,Vivaan Pillai; Neel Mehta; Saira Saxena,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0470,document_0470.txt,Design and Assessment of library resource recommendation,Aarav Bhat,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0471,document_0471.txt,Crop Disease Detection,Saira Rao; Manav Chatterjee,2025-12-03,Electrical Engineering,"computer vision, crop disease, agriculture",,train
+DOC-0472,document_0472.txt,Urban Traffic Flow Forecasting — A Prototype Study,Farhan Verma; Pranav Rao; Meera Bhat; Kiara Pillai,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0473,document_0473.txt,An Evaluation of low-cost air quality monitoring,Tara Pillai,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0474,document_0474.txt,Campus Energy Analytics Using a Data-Driven Approach,Pranav Saxena; Dev Sharma,2024-07-15,Computer Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0475,document_0475.txt,Design and Assessment of student internship experience,Meera Menon,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0476,document_0476.txt,Water Quality Classification,Pranav Sharma; Suhana Chatterjee,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0477,document_0477.txt,Smart Waste Collection — A Prototype Study,Vivaan Joshi; Rohan Reddy,2024-07-15,Mechanical Engineering,"IoT, waste management, route optimisation",,train
+DOC-0478,document_0478.txt,An Evaluation of assistive navigation prototype,Vivaan Patel; Reyansh Ghosh; Pooja Chatterjee,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0479,document_0479.txt,Solar Power Output Estimation Using a Data-Driven Approach,Aisha Reddy; Farhan Patel,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0480,document_0480.txt,Design and Assessment of library resource recommendation,,2024-07-15,Information Science,"recommendation systems, information retrieval, ranking",authors,train
+DOC-0481,document_0481.txt,Crop Disease Detection,Dev Naidu; Ishita Menon; Ibrahim Verma,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0482,document_0482.txt,Urban Traffic Flow Forecasting — A Prototype Study,Tara Das; Pooja Kapoor; Ira Sharma; Diya Menon,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0483,document_0483.txt,An Evaluation of low-cost air quality monitoring,Rohan Khan; Ira Fernandes; Aditya Bhat,2024-07-15,AIML,"IoT, sensors, air quality, embedded systems",,train
+DOC-0484,document_0484.txt,Campus Energy Analytics Using a Data-Driven Approach,Reyansh Verma,2024-07-15,Data Science,,keywords,train
+DOC-0485,document_0485.txt,,Saira Ghosh,2024-07-15,Information Science,"internship, software development, teamwork",title,train
+DOC-0486,document_0486.txt,Water Quality Classification,Manav Saxena; Aisha Reddy,2024-07-15,Information Science,"water quality, machine learning, environment",,train
+DOC-0487,document_0487.txt,Smart Waste Collection — A Prototype Study,Reyansh Chatterjee; Aisha Khan; Ibrahim Khan; Rohan Patel,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0488,document_0488.txt,An Evaluation of assistive navigation prototype,Harsh Kapoor; Dev Kapoor; Vivaan Pillai,2024-07-15,Information Science,,keywords,train
+DOC-0489,document_0489.txt,Solar Power Output Estimation Using a Data-Driven Approach,Harsh Bose; Rahul Verma; Tara Iyer; Diya Menon,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0490,document_0490.txt,Design and Assessment of library resource recommendation,Pranav Sharma; Zoya Bose; Vivaan Sharma; Tara Sharma,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0491,document_0491.txt,Crop Disease Detection,Arjun Patel,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0492,document_0492.txt,Urban Traffic Flow Forecasting — A Prototype Study,Rohan Chatterjee,,Information Science,"time series, traffic prediction, smart city",date,train
+DOC-0493,document_0493.txt,An Evaluation of low-cost air quality monitoring,Sana Joshi; Kabir Patel,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0494,document_0494.txt,Campus Energy Analytics Using a Data-Driven Approach,Manav Iyer; Om Bhat; Aisha Bose,2025-12-03,,"energy efficiency, sustainability, building analytics",department,train
+DOC-0495,document_0495.txt,Design and Assessment of student internship experience,Kiara Ghosh; Manav Naidu,2024-07-15,Data Science,"internship, software development, teamwork",,train
+DOC-0496,document_0496.txt,Water Quality Classification,,2024-07-15,AIML,"water quality, machine learning, environment",authors,train
+DOC-0497,document_0497.txt,Smart Waste Collection — A Prototype Study,Farhan Kulkarni,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0498,document_0498.txt,An Evaluation of assistive navigation prototype,Nisha Ghosh; Aditya Pillai,2024-07-15,Computer Science,"accessibility, mobile computing, navigation",,train
+DOC-0499,document_0499.txt,Solar Power Output Estimation Using a Data-Driven Approach,Meera Malhotra,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0500,document_0500.txt,Design and Assessment of library resource recommendation,Fatima Naidu; Aarav Das,2024-07-15,,"recommendation systems, information retrieval, ranking",department,train
+DOC-0501,document_0501.txt,Crop Disease Detection,Yash Malhotra; Tara Verma; Nisha Ghosh,2024-07-15,Electronics and Communication,"computer vision, crop disease, agriculture",,train
+DOC-0502,document_0502.txt,Urban Traffic Flow Forecasting — A Prototype Study,Yash Kulkarni; Kavya Das; Pooja Kulkarni; Pranav Chatterjee,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0503,document_0503.txt,An Evaluation of low-cost air quality monitoring,Tara Kapoor; Dev D'Souza; Aditya D'Souza,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0504,document_0504.txt,Campus Energy Analytics Using a Data-Driven Approach,Ibrahim Khan; Ibrahim Das,,AIML,"energy efficiency, sustainability, building analytics",date,train
+DOC-0505,document_0505.txt,Design and Assessment of student internship experience,Farhan Joshi,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0506,document_0506.txt,Water Quality Classification,Suhana Saxena; Kiara Rao; Rohan D'Souza; Sana Mehta,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0507,document_0507.txt,Smart Waste Collection — A Prototype Study,Diya Chatterjee,2025-12-03,Electrical Engineering,"IoT, waste management, route optimisation",,train
+DOC-0508,document_0508.txt,An Evaluation of assistive navigation prototype,Rahul Naidu,2024-07,Information Science,,keywords,train
+DOC-0509,document_0509.txt,Solar Power Output Estimation Using a Data-Driven Approach,Om Das; Kabir Chatterjee; Rahul Joshi,2024-07,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0510,document_0510.txt,Design and Assessment of library resource recommendation,Ananya D'Souza,2025-12-03,Electrical Engineering,"recommendation systems, information retrieval, ranking",,train
+DOC-0511,document_0511.txt,Crop Disease Detection,Neel Saxena; Arjun Kapoor; Fatima Mehta,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0512,document_0512.txt,Urban Traffic Flow Forecasting — A Prototype Study,Aarav Naidu; Rahul Naidu; Pooja Pillai; Ishita Kulkarni,2025-12-03,Computer Science,,keywords,train
+DOC-0513,document_0513.txt,An Evaluation of low-cost air quality monitoring,Fatima Kulkarni; Tanvi Kulkarni,2024-07-15,Computer Science,,keywords,train
+DOC-0514,document_0514.txt,Campus Energy Analytics Using a Data-Driven Approach,Ananya Malhotra; Ishita Ghosh; Meera Sharma,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0515,document_0515.txt,Design and Assessment of student internship experience,Manav Naidu,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0516,document_0516.txt,Water Quality Classification,Pooja Bose; Ananya Rao; Aarav Shetty,,AIML,"water quality, machine learning, environment",date,train
+DOC-0517,document_0517.txt,Smart Waste Collection — A Prototype Study,Meera Chatterjee; Tara Kapoor,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0518,document_0518.txt,An Evaluation of assistive navigation prototype,Pooja Saxena; Ira Naidu; Kiara Kapoor,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0519,document_0519.txt,Solar Power Output Estimation Using a Data-Driven Approach,Reyansh Desai; Manav Desai; Suhana Das; Kabir Patel,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0520,document_0520.txt,Design and Assessment of library resource recommendation,Aarav Reddy; Saira Khan; Diya Patel,2025-12-03,,"recommendation systems, information retrieval, ranking",department,train
+DOC-0521,document_0521.txt,Crop Disease Detection,Om Reddy,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0522,document_0522.txt,Urban Traffic Flow Forecasting — A Prototype Study,Kabir Bhat,2024-07-15,Data Science,"time series, traffic prediction, smart city",,train
+DOC-0523,document_0523.txt,An Evaluation of low-cost air quality monitoring,Aditya Saxena; Neel Das; Zoya Reddy; Ira Kulkarni,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0524,document_0524.txt,Campus Energy Analytics Using a Data-Driven Approach,Saira Rao; Reyansh Verma,,Data Science,"energy efficiency, sustainability, building analytics",date,train
+DOC-0525,document_0525.txt,Design and Assessment of student internship experience,Kabir Fernandes; Aarav Mehta; Rohan Patel; Diya Kulkarni,2025-12-03,Mechanical Engineering,"internship, software development, teamwork",,train
+DOC-0526,document_0526.txt,Water Quality Classification,Arjun Patel,2024-07-15,AIML,"water quality, machine learning, environment",,train
+DOC-0527,document_0527.txt,Smart Waste Collection — A Prototype Study,Ibrahim Joshi; Pranav Reddy,2024-07,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0528,document_0528.txt,An Evaluation of assistive navigation prototype,Pooja Pillai; Nisha Das,,Mechanical Engineering,"accessibility, mobile computing, navigation",date,train
+DOC-0529,document_0529.txt,Solar Power Output Estimation Using a Data-Driven Approach,Aisha Reddy,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0530,document_0530.txt,Design and Assessment of library resource recommendation,Tanvi Malhotra; Arjun Joshi; Mira Das,2025-12-03,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0531,document_0531.txt,Crop Disease Detection,Manav Pillai; Meera D'Souza; Ira Mehta,2024-07,Computer Science,"computer vision, crop disease, agriculture",,train
+DOC-0532,document_0532.txt,Urban Traffic Flow Forecasting — A Prototype Study,Neel Ghosh; Rahul Bhat; Sana Reddy,,Computer Science,"time series, traffic prediction, smart city",date,train
+DOC-0533,document_0533.txt,An Evaluation of low-cost air quality monitoring,Rahul Bhat; Manav Bose; Reyansh D'Souza,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0534,document_0534.txt,Campus Energy Analytics Using a Data-Driven Approach,Rohan Joshi; Ananya Iyer,2025-12-03,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0535,document_0535.txt,Design and Assessment of student internship experience,Vivaan Joshi,2025-12-03,Information Science,"internship, software development, teamwork",,train
+DOC-0536,document_0536.txt,Water Quality Classification,Ananya Fernandes; Farhan Bhat; Pooja Ghosh,,AIML,"water quality, machine learning, environment",date,train
+DOC-0537,document_0537.txt,Smart Waste Collection — A Prototype Study,Manav Rao; Reyansh Verma,2024-07-15,Electrical Engineering,"IoT, waste management, route optimisation",,train
+DOC-0538,document_0538.txt,An Evaluation of assistive navigation prototype,Pooja Kapoor; Fatima Fernandes,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0539,document_0539.txt,Solar Power Output Estimation Using a Data-Driven Approach,Zoya Rao; Kiara Mehta; Aditya Bhat; Om Bose,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0540,document_0540.txt,Design and Assessment of library resource recommendation,Meera Nair; Om Sharma,2024-07-15,,"recommendation systems, information retrieval, ranking",department,train
+DOC-0541,document_0541.txt,Crop Disease Detection,Kavya Reddy; Aditya Chatterjee; Mira Malhotra,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0542,document_0542.txt,Urban Traffic Flow Forecasting — A Prototype Study,Pooja Sharma; Manav Reddy,2025-12-03,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0543,document_0543.txt,An Evaluation of low-cost air quality monitoring,Kabir Fernandes,2024-07-15,Mechanical Engineering,"IoT, sensors, air quality, embedded systems",,train
+DOC-0544,document_0544.txt,Campus Energy Analytics Using a Data-Driven Approach,,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",authors,train
+DOC-0545,document_0545.txt,Design and Assessment of student internship experience,Reyansh Bhat,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0546,document_0546.txt,Water Quality Classification,Aditya Joshi; Rahul Khan; Kavya Shetty,2024-07-15,Mechanical Engineering,"water quality, machine learning, environment",,train
+DOC-0547,document_0547.txt,Smart Waste Collection — A Prototype Study,Ira Saxena; Pooja Reddy; Mira Patel,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0548,document_0548.txt,An Evaluation of assistive navigation prototype,Manav Fernandes; Mira Pillai; Ishita Saxena; Rohan Verma,2024-07-15,Information Science,,keywords,train
+DOC-0549,document_0549.txt,Solar Power Output Estimation Using a Data-Driven Approach,Aditya Iyer; Mira Fernandes; Diya Desai,2025-12-03,Computer Science,"renewable energy, solar power, forecasting",,train
+DOC-0550,document_0550.txt,Design and Assessment of library resource recommendation,Nisha Menon; Ibrahim Iyer,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0551,document_0551.txt,Crop Disease Detection,Sana Joshi; Neel Ghosh,2024-07-15,AIML,,keywords,train
+DOC-0552,document_0552.txt,Urban Traffic Flow Forecasting — A Prototype Study,,2025-12-03,AIML,"time series, traffic prediction, smart city",authors,train
+DOC-0553,document_0553.txt,An Evaluation of low-cost air quality monitoring,Om Reddy; Sana Iyer,2024-07,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0554,document_0554.txt,Campus Energy Analytics Using a Data-Driven Approach,Om Mehta; Vivaan Pillai; Saira D'Souza,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0555,document_0555.txt,Design and Assessment of student internship experience,Suhana Malhotra; Sana Menon,2025-12-03,Electronics and Communication,"internship, software development, teamwork",,train
+DOC-0556,document_0556.txt,Water Quality Classification,Sana Saxena; Neel Reddy,,AIML,"water quality, machine learning, environment",date,train
+DOC-0557,document_0557.txt,Smart Waste Collection — A Prototype Study,Pooja Desai; Vivaan Menon,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0558,document_0558.txt,An Evaluation of assistive navigation prototype,Manav Kulkarni; Pooja D'Souza; Neel Sharma,2024-07-15,Electrical Engineering,"accessibility, mobile computing, navigation",,train
+DOC-0559,document_0559.txt,Solar Power Output Estimation Using a Data-Driven Approach,Suhana Bhat; Aisha Menon; Kabir Malhotra; Sana Mehta,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0560,document_0560.txt,Design and Assessment of library resource recommendation,Mira Fernandes,,Data Science,"recommendation systems, information retrieval, ranking",date,train
+DOC-0561,document_0561.txt,Crop Disease Detection,Manav Naidu; Aisha Bhat; Rohan Pillai; Sana Kapoor,2024-07,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0562,document_0562.txt,Urban Traffic Flow Forecasting — A Prototype Study,Aisha Chatterjee; Zoya Khan,2025-12-03,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0563,document_0563.txt,An Evaluation of low-cost air quality monitoring,Yash Desai; Farhan Chatterjee,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0564,document_0564.txt,Campus Energy Analytics Using a Data-Driven Approach,Saira Verma; Neel Nair,2024-07,Mechanical Engineering,"energy efficiency, sustainability, building analytics",,train
+DOC-0565,document_0565.txt,Design and Assessment of student internship experience,Farhan D'Souza,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0566,document_0566.txt,Water Quality Classification,Ibrahim Verma,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0567,document_0567.txt,Smart Waste Collection — A Prototype Study,Kabir Rao; Ishita Bose; Pranav Bhat,2024-07-15,AIML,"IoT, waste management, route optimisation",,train
+DOC-0568,document_0568.txt,An Evaluation of assistive navigation prototype,Reyansh Menon; Nisha Kulkarni; Tara Kulkarni,2025-12-03,,"accessibility, mobile computing, navigation",department,train
+DOC-0569,document_0569.txt,Solar Power Output Estimation Using a Data-Driven Approach,Harsh Kulkarni; Aditya Saxena,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0570,document_0570.txt,Design and Assessment of library resource recommendation,Tara Menon; Arjun Malhotra; Aarav Shetty,2024-07-15,,"recommendation systems, information retrieval, ranking",department,train
+DOC-0571,document_0571.txt,Crop Disease Detection,Aditya Shetty; Fatima Ghosh; Nisha Pillai; Aarav Menon,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0572,document_0572.txt,Urban Traffic Flow Forecasting — A Prototype Study,,2024-07-15,Computer Science,"time series, traffic prediction, smart city",authors,train
+DOC-0573,document_0573.txt,An Evaluation of low-cost air quality monitoring,Ishita Menon,2025-12-03,Information Science,"IoT, sensors, air quality, embedded systems",,train
+DOC-0574,document_0574.txt,Campus Energy Analytics Using a Data-Driven Approach,Saira Menon; Saira Fernandes,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0575,document_0575.txt,Design and Assessment of student internship experience,Vivaan Sharma; Reyansh Nair; Ira Saxena,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0576,document_0576.txt,Water Quality Classification,,2024-07-15,Electronics and Communication,"water quality, machine learning, environment",authors,train
+DOC-0577,document_0577.txt,Smart Waste Collection — A Prototype Study,Sana Chatterjee; Fatima Khan; Mira Rao; Ishita Naidu,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0578,document_0578.txt,An Evaluation of assistive navigation prototype,Aarav Iyer; Pranav Menon,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0579,document_0579.txt,Solar Power Output Estimation Using a Data-Driven Approach,Aarav Nair,2024-07-15,Data Science,"renewable energy, solar power, forecasting",,train
+DOC-0580,document_0580.txt,Design and Assessment of library resource recommendation,Kiara Bose; Arjun Kapoor; Kabir Joshi,,Data Science,"recommendation systems, information retrieval, ranking",date,train
+DOC-0581,document_0581.txt,Crop Disease Detection,Zoya Joshi; Sana Iyer; Kiara Mehta,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0582,document_0582.txt,,Pooja Naidu; Vivaan Verma; Zoya Joshi,2024-07-15,AIML,"time series, traffic prediction, smart city",title,train
+DOC-0583,document_0583.txt,An Evaluation of low-cost air quality monitoring,Nisha Bhat; Zoya Joshi; Vivaan Chatterjee,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0584,document_0584.txt,Campus Energy Analytics Using a Data-Driven Approach,Harsh Naidu,2025-12-03,Data Science,,keywords,train
+DOC-0585,document_0585.txt,Design and Assessment of student internship experience,Sana Desai,2024-07-15,Computer Science,"internship, software development, teamwork",,train
+DOC-0586,document_0586.txt,Water Quality Classification,Rohan Kulkarni; Reyansh Verma; Farhan Bhat,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0587,document_0587.txt,Smart Waste Collection — A Prototype Study,Yash Kapoor,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0588,document_0588.txt,An Evaluation of assistive navigation prototype,Aisha Desai; Aarav Patel,,Electrical Engineering,"accessibility, mobile computing, navigation",date,train
+DOC-0589,document_0589.txt,Solar Power Output Estimation Using a Data-Driven Approach,Fatima Pillai; Zoya Naidu; Diya Fernandes,2024-07-15,Computer Science,"renewable energy, solar power, forecasting",,train
+DOC-0590,document_0590.txt,Design and Assessment of library resource recommendation,Sana Ghosh; Neel Saxena; Aisha Bose,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0591,document_0591.txt,Crop Disease Detection,Rohan Naidu; Rohan Sharma; Vivaan Reddy,2025-12-03,Mechanical Engineering,"computer vision, crop disease, agriculture",,train
+DOC-0592,document_0592.txt,Urban Traffic Flow Forecasting — A Prototype Study,,2024-07-15,Computer Science,"time series, traffic prediction, smart city",authors,train
+DOC-0593,document_0593.txt,An Evaluation of low-cost air quality monitoring,Arjun D'Souza; Tara Saxena,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0594,document_0594.txt,Campus Energy Analytics Using a Data-Driven Approach,Aarav Kulkarni,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0595,document_0595.txt,Design and Assessment of student internship experience,Saira Fernandes; Tanvi Reddy,2024-07,Information Science,"internship, software development, teamwork",,train
+DOC-0596,document_0596.txt,Water Quality Classification,Arjun Chatterjee; Rohan Menon; Kavya Kulkarni,2024-07,AIML,"water quality, machine learning, environment",,train
+DOC-0597,document_0597.txt,Smart Waste Collection — A Prototype Study,Pooja Kapoor; Harsh Chatterjee; Ira Malhotra; Aisha Menon,2025-12-03,AIML,"IoT, waste management, route optimisation",,train
+DOC-0598,document_0598.txt,An Evaluation of assistive navigation prototype,Kabir Naidu; Kabir Reddy,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0599,document_0599.txt,Solar Power Output Estimation Using a Data-Driven Approach,Pranav Kapoor; Aditya Joshi; Om Kapoor,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0600,document_0600.txt,Design and Assessment of library resource recommendation,,2025-12-03,AIML,"recommendation systems, information retrieval, ranking",authors,train
+DOC-0601,document_0601.txt,Crop Disease Detection,Yash Malhotra; Aditya Reddy,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0602,document_0602.txt,Urban Traffic Flow Forecasting — A Prototype Study,Ibrahim Mehta; Arjun Bose; Rahul Khan; Reyansh Bose,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0603,document_0603.txt,An Evaluation of low-cost air quality monitoring,Om Sharma,2024-07-15,Mechanical Engineering,"IoT, sensors, air quality, embedded systems",,train
+DOC-0604,document_0604.txt,Campus Energy Analytics Using a Data-Driven Approach,Kabir Fernandes; Ishita Nair; Harsh Mehta,2024-07-15,Data Science,,keywords,train
+DOC-0605,document_0605.txt,Design and Assessment of student internship experience,Kiara Fernandes; Saira Reddy; Meera Kapoor,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0606,document_0606.txt,Water Quality Classification,Nisha Pillai; Yash Naidu; Saira Reddy,2025-12-03,Mechanical Engineering,"water quality, machine learning, environment",,train
+DOC-0607,document_0607.txt,Smart Waste Collection — A Prototype Study,Pooja Shetty; Kiara Kapoor; Vivaan Kulkarni,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0608,document_0608.txt,An Evaluation of assistive navigation prototype,,2025-12-03,,"accessibility, mobile computing, navigation",authors; department,train
+DOC-0609,document_0609.txt,Solar Power Output Estimation Using a Data-Driven Approach,Tanvi Kulkarni; Tara Shetty,2024-07-15,Information Science,"renewable energy, solar power, forecasting",,train
+DOC-0610,document_0610.txt,Design and Assessment of library resource recommendation,Rahul Saxena; Arjun Pillai; Ibrahim Das,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0611,document_0611.txt,Crop Disease Detection,Om D'Souza,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0612,document_0612.txt,Urban Traffic Flow Forecasting — A Prototype Study,Zoya Chatterjee; Tanvi Ghosh; Aisha Menon; Harsh Iyer,,Information Science,"time series, traffic prediction, smart city",date,train
+DOC-0613,document_0613.txt,An Evaluation of low-cost air quality monitoring,Yash Bhat; Ibrahim Kulkarni,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0614,document_0614.txt,Campus Energy Analytics Using a Data-Driven Approach,Pooja Verma; Nisha Chatterjee; Fatima Bhat,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0615,document_0615.txt,Design and Assessment of student internship experience,Kiara Naidu; Nisha Khan,2024-07-15,Mechanical Engineering,"internship, software development, teamwork",,train
+DOC-0616,document_0616.txt,Water Quality Classification,Tanvi Pillai; Reyansh Rao; Nisha Bose,,AIML,"water quality, machine learning, environment",date,train
+DOC-0617,document_0617.txt,Smart Waste Collection — A Prototype Study,Vivaan Shetty; Suhana Menon; Arjun Rao,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0618,document_0618.txt,An Evaluation of assistive navigation prototype,Ibrahim Malhotra; Pranav Iyer,2025-12-03,Mechanical Engineering,"accessibility, mobile computing, navigation",,train
+DOC-0619,document_0619.txt,Solar Power Output Estimation Using a Data-Driven Approach,Ira Pillai; Vivaan Bose,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0620,document_0620.txt,Design and Assessment of library resource recommendation,Kavya Menon,2024-07,,"recommendation systems, information retrieval, ranking",department,train
+DOC-0621,document_0621.txt,Crop Disease Detection,Kavya Nair; Sana Sharma,2025-12-03,Information Science,"computer vision, crop disease, agriculture",,train
+DOC-0622,document_0622.txt,Urban Traffic Flow Forecasting — A Prototype Study,Tara Das; Aarav Mehta,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0623,document_0623.txt,An Evaluation of low-cost air quality monitoring,Neel Chatterjee,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0624,document_0624.txt,Campus Energy Analytics Using a Data-Driven Approach,,2024-07,Electrical Engineering,"energy efficiency, sustainability, building analytics",authors,train
+DOC-0625,document_0625.txt,Design and Assessment of student internship experience,Reyansh Saxena; Kabir Malhotra; Fatima Bose,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0626,document_0626.txt,Water Quality Classification,Mira Kulkarni; Harsh Fernandes; Ishita Naidu; Ananya Joshi,2024-07-15,AIML,"water quality, machine learning, environment",,train
+DOC-0627,document_0627.txt,Smart Waste Collection — A Prototype Study,Neel Saxena; Dev Nair; Suhana Sharma; Pranav Shetty,,AIML,"IoT, waste management, route optimisation",date,train
+DOC-0628,document_0628.txt,An Evaluation of assistive navigation prototype,Saira Verma; Reyansh Ghosh; Neel Sharma,2024-07-15,Information Science,,keywords,train
+DOC-0629,document_0629.txt,Solar Power Output Estimation Using a Data-Driven Approach,Saira Rao; Pooja Ghosh; Meera Reddy,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0630,document_0630.txt,Design and Assessment of library resource recommendation,Yash Joshi,2024-07-15,AIML,"recommendation systems, information retrieval, ranking",,train
+DOC-0631,document_0631.txt,Crop Disease Detection,Harsh Joshi; Pooja Patel,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0632,document_0632.txt,Urban Traffic Flow Forecasting — A Prototype Study,Rahul Desai; Tara Bhat; Yash Verma,2025-12-03,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0633,document_0633.txt,An Evaluation of low-cost air quality monitoring,Rahul Shetty,2024-07-15,Data Science,"IoT, sensors, air quality, embedded systems",,train
+DOC-0634,document_0634.txt,Campus Energy Analytics Using a Data-Driven Approach,Neel Verma; Aarav Khan; Farhan Mehta; Arjun Sharma,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0635,document_0635.txt,Design and Assessment of student internship experience,Reyansh Ghosh; Sana Rao; Ishita Naidu; Fatima Sharma,2024-07,Information Science,"internship, software development, teamwork",,train
+DOC-0636,document_0636.txt,Water Quality Classification,Diya Rao; Aarav Shetty,,AIML,"water quality, machine learning, environment",date,train
+DOC-0637,document_0637.txt,Smart Waste Collection — A Prototype Study,Harsh Joshi; Om Bose,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0638,document_0638.txt,An Evaluation of assistive navigation prototype,Kabir Bhat; Ira Malhotra; Pooja Desai; Rohan Bhat,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0639,document_0639.txt,Solar Power Output Estimation Using a Data-Driven Approach,Aarav Bhat; Suhana Kulkarni; Pranav Patel,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0640,document_0640.txt,Design and Assessment of library resource recommendation,,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",authors,train
+DOC-0641,document_0641.txt,Crop Disease Detection,Om Bhat,2025-12-03,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0642,document_0642.txt,Urban Traffic Flow Forecasting — A Prototype Study,Yash Naidu; Kavya Bhat,2025-12-03,Mechanical Engineering,"time series, traffic prediction, smart city",,train
+DOC-0643,document_0643.txt,An Evaluation of low-cost air quality monitoring,Vivaan Rao,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0644,document_0644.txt,Campus Energy Analytics Using a Data-Driven Approach,Ananya Malhotra; Meera Kapoor; Ishita Malhotra,2025-12-03,Data Science,,keywords,train
+DOC-0645,document_0645.txt,Design and Assessment of student internship experience,Mira Malhotra; Aarav Naidu; Ira Das,2025-12-03,Electrical Engineering,"internship, software development, teamwork",,train
+DOC-0646,document_0646.txt,Water Quality Classification,Dev Pillai; Vivaan Rao,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0647,document_0647.txt,Smart Waste Collection — A Prototype Study,Rohan Mehta; Arjun Menon,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0648,document_0648.txt,An Evaluation of assistive navigation prototype,Yash Sharma; Ibrahim Chatterjee; Pooja Menon,,Data Science,"accessibility, mobile computing, navigation",date,train
+DOC-0649,document_0649.txt,Solar Power Output Estimation Using a Data-Driven Approach,Om Verma; Sana Shetty; Pooja Rao; Pooja D'Souza,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0650,document_0650.txt,Design and Assessment of library resource recommendation,Reyansh Mehta; Om Kapoor; Aarav Patel; Sana Mehta,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0651,document_0651.txt,Crop Disease Detection,Suhana Iyer; Neel Pillai; Sana Mehta,2024-07,Computer Science,"computer vision, crop disease, agriculture",,train
+DOC-0652,document_0652.txt,Urban Traffic Flow Forecasting — A Prototype Study,Zoya Naidu; Om Fernandes; Neel Bose,,Computer Science,"time series, traffic prediction, smart city",date,train
+DOC-0653,document_0653.txt,An Evaluation of low-cost air quality monitoring,Suhana Kapoor; Neel Menon,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0654,document_0654.txt,Campus Energy Analytics Using a Data-Driven Approach,Suhana Khan; Aisha Pillai,2024-07-15,Information Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0655,document_0655.txt,Design and Assessment of student internship experience,Pranav Mehta; Aisha Kapoor; Tara Rao; Arjun Iyer,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0656,document_0656.txt,Water Quality Classification,Rahul Ghosh; Yash Reddy; Rahul Rao; Dev Rao,,AIML,"water quality, machine learning, environment",date,train
+DOC-0657,document_0657.txt,Smart Waste Collection — A Prototype Study,Meera Sharma; Pooja Ghosh,2024-07,Mechanical Engineering,"IoT, waste management, route optimisation",,train
+DOC-0658,document_0658.txt,An Evaluation of assistive navigation prototype,Aarav Malhotra; Aditya Ghosh,2024-07,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0659,document_0659.txt,Solar Power Output Estimation Using a Data-Driven Approach,Rohan Malhotra; Sana Ghosh; Manav Das; Harsh Saxena,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0660,document_0660.txt,Design and Assessment of library resource recommendation,,2025-12-03,Mechanical Engineering,"recommendation systems, information retrieval, ranking",authors,train
+DOC-0661,document_0661.txt,Crop Disease Detection,Ibrahim Menon; Mira Ghosh,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0662,document_0662.txt,Urban Traffic Flow Forecasting — A Prototype Study,Pranav Khan; Pranav Nair; Ibrahim Verma,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0663,document_0663.txt,An Evaluation of low-cost air quality monitoring,Pranav Sharma; Saira Bhat; Harsh Naidu,2024-07-15,Computer Science,"IoT, sensors, air quality, embedded systems",,train
+DOC-0664,document_0664.txt,Campus Energy Analytics Using a Data-Driven Approach,,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",authors,train
+DOC-0665,document_0665.txt,Design and Assessment of student internship experience,Vivaan Kulkarni; Om Reddy; Zoya Patel,2024-07-15,Information Science,,keywords,train
+DOC-0666,document_0666.txt,Water Quality Classification,Reyansh Joshi; Sana Das; Arjun Fernandes,2025-12-03,Computer Science,"water quality, machine learning, environment",,train
+DOC-0667,document_0667.txt,Smart Waste Collection — A Prototype Study,Diya Patel; Kiara Bose,2024-07,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0668,document_0668.txt,An Evaluation of assistive navigation prototype,,2024-07-15,Information Science,"accessibility, mobile computing, navigation",authors,train
+DOC-0669,document_0669.txt,Solar Power Output Estimation Using a Data-Driven Approach,Reyansh Saxena; Diya D'Souza; Zoya Nair,2024-07,Electronics and Communication,"renewable energy, solar power, forecasting",,train
+DOC-0670,document_0670.txt,Design and Assessment of library resource recommendation,Ibrahim Menon,2025-12-03,Data Science,"recommendation systems, information retrieval, ranking",,train
+DOC-0671,document_0671.txt,Crop Disease Detection,Neel Desai; Rahul Patel,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0672,document_0672.txt,Urban Traffic Flow Forecasting — A Prototype Study,Fatima Malhotra,2025-12-03,Electronics and Communication,,keywords,train
+DOC-0673,document_0673.txt,An Evaluation of low-cost air quality monitoring,Kabir Naidu; Fatima Ghosh; Harsh Nair; Kiara D'Souza,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0674,document_0674.txt,Campus Energy Analytics Using a Data-Driven Approach,Ananya Mehta; Tara D'Souza; Kavya Iyer; Kabir Reddy,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0675,document_0675.txt,Design and Assessment of student internship experience,Saira Mehta; Sana Patel; Vivaan Verma,2024-07-15,Electrical Engineering,"internship, software development, teamwork",,train
+DOC-0676,document_0676.txt,Water Quality Classification,Meera Iyer; Aisha Bose; Aisha Iyer,,AIML,"water quality, machine learning, environment",date,train
+DOC-0677,document_0677.txt,Smart Waste Collection — A Prototype Study,Zoya Bhat; Manav Naidu,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0678,document_0678.txt,An Evaluation of assistive navigation prototype,Suhana Khan,2024-07-15,Electronics and Communication,"accessibility, mobile computing, navigation",,train
+DOC-0679,document_0679.txt,,Reyansh Malhotra; Ibrahim Iyer; Kavya Menon,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",title,train
+DOC-0680,document_0680.txt,Design and Assessment of library resource recommendation,,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",authors,train
+DOC-0681,document_0681.txt,Crop Disease Detection,Ibrahim Chatterjee; Harsh Shetty; Kabir Bose,2024-07-15,Mechanical Engineering,"computer vision, crop disease, agriculture",,train
+DOC-0682,document_0682.txt,Urban Traffic Flow Forecasting — A Prototype Study,Om D'Souza; Sana Ghosh; Ananya Kulkarni,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,train
+DOC-0683,document_0683.txt,An Evaluation of low-cost air quality monitoring,Ishita Iyer; Pooja Sharma,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,train
+DOC-0684,document_0684.txt,Campus Energy Analytics Using a Data-Driven Approach,Kabir Naidu; Saira Joshi; Yash Joshi,,Information Science,,date; keywords,train
+DOC-0685,document_0685.txt,Design and Assessment of student internship experience,Om Malhotra,2024-07-15,Information Science,"internship, software development, teamwork",,train
+DOC-0686,document_0686.txt,Water Quality Classification,Nisha Pillai; Aarav Das; Neel D'Souza,2025-12-03,AIML,"water quality, machine learning, environment",,train
+DOC-0687,document_0687.txt,Smart Waste Collection — A Prototype Study,Sana Saxena; Zoya Pillai; Tanvi Kapoor; Aarav Iyer,2024-07-15,Electronics and Communication,"IoT, waste management, route optimisation",,train
+DOC-0688,document_0688.txt,An Evaluation of assistive navigation prototype,Tanvi Iyer; Farhan Mehta; Diya Iyer,,Information Science,"accessibility, mobile computing, navigation",date,train
+DOC-0689,document_0689.txt,Solar Power Output Estimation Using a Data-Driven Approach,Om Desai; Aditya Pillai; Suhana Reddy,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,train
+DOC-0690,document_0690.txt,Design and Assessment of library resource recommendation,Tanvi Bose; Zoya Pillai; Rahul Ghosh,2024-07-15,Mechanical Engineering,"recommendation systems, information retrieval, ranking",,train
+DOC-0691,document_0691.txt,Crop Disease Detection,Fatima D'Souza; Ananya Naidu; Aditya Ghosh,2024-07-15,AIML,"computer vision, crop disease, agriculture",,train
+DOC-0692,document_0692.txt,Urban Traffic Flow Forecasting — A Prototype Study,,2024-07-15,Computer Science,"time series, traffic prediction, smart city",authors,train
+DOC-0693,document_0693.txt,An Evaluation of low-cost air quality monitoring,Ibrahim Sharma; Rohan Menon; Farhan Verma,2024-07-15,Data Science,"IoT, sensors, air quality, embedded systems",,train
+DOC-0694,document_0694.txt,Campus Energy Analytics Using a Data-Driven Approach,Aarav Fernandes; Farhan Das; Tanvi Menon; Ishita Naidu,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,train
+DOC-0695,document_0695.txt,Design and Assessment of student internship experience,Aisha Pillai; Rahul Shetty; Pooja Reddy,2024-07,Information Science,"internship, software development, teamwork",,train
+DOC-0696,document_0696.txt,Water Quality Classification,Mira Naidu; Meera Ghosh; Sana Kulkarni,2024-07-15,Computer Science,"water quality, machine learning, environment",,train
+DOC-0697,document_0697.txt,Smart Waste Collection — A Prototype Study,Ira Das; Ira Naidu; Yash Fernandes,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,train
+DOC-0698,document_0698.txt,An Evaluation of assistive navigation prototype,Ibrahim Naidu; Ibrahim Shetty; Om Malhotra,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,train
+DOC-0699,document_0699.txt,Solar Power Output Estimation Using a Data-Driven Approach,Aisha Reddy,2024-07-15,Data Science,"renewable energy, solar power, forecasting",,train
+DOC-0700,document_0700.txt,Design and Assessment of library resource recommendation,Kabir Nair; Suhana Rao; Kavya Saxena,,Data Science,"recommendation systems, information retrieval, ranking",date,train
+DOC-0701,document_0701.txt,Crop Disease Detection,Farhan D'Souza; Pooja Patel; Aisha Naidu,2024-07-15,AIML,"computer vision, crop disease, agriculture",,validation
+DOC-0702,document_0702.txt,Urban Traffic Flow Forecasting — A Prototype Study,Ananya Fernandes; Rohan Rao; Ishita Mehta,2025-12-03,AIML,"time series, traffic prediction, smart city",,validation
+DOC-0703,document_0703.txt,An Evaluation of low-cost air quality monitoring,Manav Sharma; Pranav Ghosh,,Electronics and Communication,"IoT, sensors, air quality, embedded systems",date,validation
+DOC-0704,document_0704.txt,Campus Energy Analytics Using a Data-Driven Approach,Pranav Bhat,,Data Science,"energy efficiency, sustainability, building analytics",date,validation
+DOC-0705,document_0705.txt,Design and Assessment of student internship experience,Pranav Mehta; Pooja D'Souza; Yash Kapoor,2025-12-03,Electronics and Communication,"internship, software development, teamwork",,validation
+DOC-0706,document_0706.txt,Water Quality Classification,Dev Malhotra,2025-12-03,AIML,"water quality, machine learning, environment",,validation
+DOC-0707,document_0707.txt,Smart Waste Collection — A Prototype Study,Kabir Shetty; Pooja Mehta; Nisha Reddy,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,validation
+DOC-0708,document_0708.txt,An Evaluation of assistive navigation prototype,Mira Khan; Om Fernandes; Aditya Naidu,,Electrical Engineering,"accessibility, mobile computing, navigation",date,validation
+DOC-0709,document_0709.txt,Solar Power Output Estimation Using a Data-Driven Approach,Rohan Malhotra; Harsh Bose; Tara Fernandes,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,validation
+DOC-0710,document_0710.txt,Design and Assessment of library resource recommendation,Ibrahim Chatterjee,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,validation
+DOC-0711,document_0711.txt,Crop Disease Detection,Dev Kapoor; Sana Naidu,2024-07-15,Data Science,"computer vision, crop disease, agriculture",,validation
+DOC-0712,document_0712.txt,Urban Traffic Flow Forecasting — A Prototype Study,Tara Shetty; Aisha Nair,,Computer Science,"time series, traffic prediction, smart city",date,validation
+DOC-0713,document_0713.txt,An Evaluation of low-cost air quality monitoring,Pooja Menon; Arjun Malhotra; Ishita Iyer,2024-07,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,validation
+DOC-0714,document_0714.txt,Campus Energy Analytics Using a Data-Driven Approach,Vivaan Joshi,2025-12-03,Data Science,"energy efficiency, sustainability, building analytics",,validation
+DOC-0715,document_0715.txt,Design and Assessment of student internship experience,Vivaan Kulkarni; Ibrahim Kulkarni,2024-07-15,Information Science,"internship, software development, teamwork",,validation
+DOC-0716,document_0716.txt,Water Quality Classification,,2024-07-15,AIML,"water quality, machine learning, environment",authors,validation
+DOC-0717,document_0717.txt,Smart Waste Collection — A Prototype Study,Ishita Fernandes; Rahul Desai,2024-07-15,Mechanical Engineering,"IoT, waste management, route optimisation",,validation
+DOC-0718,document_0718.txt,An Evaluation of assistive navigation prototype,Pooja Kulkarni,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,validation
+DOC-0719,document_0719.txt,Solar Power Output Estimation Using a Data-Driven Approach,Mira Khan; Diya Ghosh; Sana Naidu,2024-07,Electrical Engineering,"renewable energy, solar power, forecasting",,validation
+DOC-0720,document_0720.txt,Design and Assessment of library resource recommendation,Yash Mehta; Zoya Khan,2025-12-03,Mechanical Engineering,,keywords,validation
+DOC-0721,document_0721.txt,Crop Disease Detection,Manav Reddy; Om Saxena; Ira Malhotra; Aditya Joshi,2025-12-03,AIML,"computer vision, crop disease, agriculture",,validation
+DOC-0722,document_0722.txt,Urban Traffic Flow Forecasting — A Prototype Study,Aditya Ghosh; Zoya Bose; Rohan Bhat; Ishita Menon,2024-07,Computer Science,,keywords,validation
+DOC-0723,document_0723.txt,An Evaluation of low-cost air quality monitoring,Suhana Malhotra,2024-07-15,AIML,"IoT, sensors, air quality, embedded systems",,validation
+DOC-0724,document_0724.txt,Campus Energy Analytics Using a Data-Driven Approach,Tanvi D'Souza; Tara Kulkarni; Sana Fernandes,2025-12-03,Data Science,,keywords,validation
+DOC-0725,document_0725.txt,Design and Assessment of student internship experience,Arjun D'Souza; Pranav Iyer,2024-07-15,Information Science,"internship, software development, teamwork",,validation
+DOC-0726,document_0726.txt,Water Quality Classification,Diya Patel; Kabir Kulkarni; Om Reddy,2024-07-15,Mechanical Engineering,"water quality, machine learning, environment",,validation
+DOC-0727,document_0727.txt,Smart Waste Collection — A Prototype Study,Farhan Bhat; Ananya Chatterjee,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,validation
+DOC-0728,document_0728.txt,An Evaluation of assistive navigation prototype,Harsh Khan,2025-12-03,,"accessibility, mobile computing, navigation",department,validation
+DOC-0729,document_0729.txt,Solar Power Output Estimation Using a Data-Driven Approach,Yash D'Souza; Tanvi Rao; Farhan Bhat,2025-12-03,AIML,"renewable energy, solar power, forecasting",,validation
+DOC-0730,document_0730.txt,Design and Assessment of library resource recommendation,Kiara Kulkarni; Aisha Saxena,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,validation
+DOC-0731,document_0731.txt,Crop Disease Detection,Vivaan Naidu; Arjun Joshi,2024-07-15,AIML,"computer vision, crop disease, agriculture",,validation
+DOC-0732,document_0732.txt,Urban Traffic Flow Forecasting — A Prototype Study,,2024-07-15,Information Science,"time series, traffic prediction, smart city",authors,validation
+DOC-0733,document_0733.txt,An Evaluation of low-cost air quality monitoring,Zoya Sharma; Kavya Verma; Farhan Shetty,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,validation
+DOC-0734,document_0734.txt,Campus Energy Analytics Using a Data-Driven Approach,Zoya Nair; Rohan Kulkarni,2025-12-03,Data Science,"energy efficiency, sustainability, building analytics",,validation
+DOC-0735,document_0735.txt,Design and Assessment of student internship experience,Tanvi Nair; Zoya Fernandes,2024-07-15,Computer Science,"internship, software development, teamwork",,validation
+DOC-0736,document_0736.txt,Water Quality Classification,Zoya Malhotra; Om Kulkarni; Ishita Sharma; Aarav Shetty,2024-07-15,AIML,,keywords,validation
+DOC-0737,document_0737.txt,Smart Waste Collection — A Prototype Study,Neel Menon,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,validation
+DOC-0738,document_0738.txt,An Evaluation of assistive navigation prototype,Mira D'Souza; Vivaan Chatterjee; Rahul Ghosh,2024-07-15,Data Science,"accessibility, mobile computing, navigation",,validation
+DOC-0739,document_0739.txt,Solar Power Output Estimation Using a Data-Driven Approach,Neel Verma; Dev Menon,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,validation
+DOC-0740,document_0740.txt,Design and Assessment of library resource recommendation,Vivaan Patel; Rohan Sharma; Suhana Chatterjee,,Data Science,"recommendation systems, information retrieval, ranking",date,validation
+DOC-0741,document_0741.txt,Crop Disease Detection,Om Iyer; Kabir Joshi; Yash Reddy; Mira Khan,2024-07-15,AIML,,keywords,validation
+DOC-0742,document_0742.txt,Urban Traffic Flow Forecasting — A Prototype Study,Mira Verma; Diya Kapoor; Aarav Pillai,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,validation
+DOC-0743,document_0743.txt,An Evaluation of low-cost air quality monitoring,Tanvi Sharma; Yash Desai; Sana Malhotra,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,validation
+DOC-0744,document_0744.txt,Campus Energy Analytics Using a Data-Driven Approach,Pooja Shetty,2024-07-15,Information Science,,keywords,validation
+DOC-0745,document_0745.txt,Design and Assessment of student internship experience,Ira Malhotra; Pooja Shetty; Diya Bhat,2024-07-15,Information Science,"internship, software development, teamwork",,validation
+DOC-0746,document_0746.txt,Water Quality Classification,Yash D'Souza; Saira Ghosh,2024-07,AIML,"water quality, machine learning, environment",,validation
+DOC-0747,document_0747.txt,Smart Waste Collection — A Prototype Study,Tara Rao; Rahul Sharma; Rahul Bose; Saira Naidu,2024-07-15,Data Science,"IoT, waste management, route optimisation",,validation
+DOC-0748,document_0748.txt,An Evaluation of assistive navigation prototype,Manav Malhotra; Aditya Chatterjee; Harsh Mehta,2024-07-15,Information Science,,keywords,validation
+DOC-0749,document_0749.txt,Solar Power Output Estimation Using a Data-Driven Approach,Kavya Malhotra; Arjun Menon,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,validation
+DOC-0750,document_0750.txt,Design and Assessment of library resource recommendation,Neel Chatterjee; Sana Iyer; Tanvi Khan,2024-07-15,Computer Science,"recommendation systems, information retrieval, ranking",,validation
+DOC-0751,document_0751.txt,Crop Disease Detection,Nisha Joshi; Nisha Bhat,2024-07-15,AIML,"computer vision, crop disease, agriculture",,validation
+DOC-0752,document_0752.txt,Urban Traffic Flow Forecasting — A Prototype Study,Farhan Chatterjee; Tanvi Saxena; Farhan Reddy,,Computer Science,"time series, traffic prediction, smart city",date,validation
+DOC-0753,document_0753.txt,An Evaluation of low-cost air quality monitoring,Ira Shetty; Meera D'Souza; Meera Shetty,2025-12-03,Electrical Engineering,"IoT, sensors, air quality, embedded systems",,validation
+DOC-0754,document_0754.txt,Campus Energy Analytics Using a Data-Driven Approach,Harsh Kulkarni; Yash Verma,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,validation
+DOC-0755,document_0755.txt,Design and Assessment of student internship experience,Pranav Bhat; Ira Pillai; Fatima Desai; Suhana Patel,2024-07-15,Information Science,"internship, software development, teamwork",,validation
+DOC-0756,document_0756.txt,Water Quality Classification,Kavya Kulkarni; Manav Verma; Pranav Shetty,2024-07-15,AIML,,keywords,validation
+DOC-0757,document_0757.txt,Smart Waste Collection — A Prototype Study,Mira Kapoor; Nisha Shetty,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,validation
+DOC-0758,document_0758.txt,An Evaluation of assistive navigation prototype,Yash Kulkarni; Fatima Kapoor,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,validation
+DOC-0759,document_0759.txt,Solar Power Output Estimation Using a Data-Driven Approach,Harsh Iyer; Yash Pillai,2025-12-03,Electronics and Communication,"renewable energy, solar power, forecasting",,validation
+DOC-0760,document_0760.txt,Design and Assessment of library resource recommendation,,2024-07-15,Data Science,,authors; keywords,validation
+DOC-0761,document_0761.txt,Crop Disease Detection,Saira Desai; Manav Saxena; Farhan Kapoor,2024-07-15,AIML,"computer vision, crop disease, agriculture",,validation
+DOC-0762,document_0762.txt,Urban Traffic Flow Forecasting — A Prototype Study,Kavya Rao; Arjun Nair; Zoya Desai,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,validation
+DOC-0763,document_0763.txt,An Evaluation of low-cost air quality monitoring,Om Naidu; Ananya Rao; Yash Saxena,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,validation
+DOC-0764,document_0764.txt,Campus Energy Analytics Using a Data-Driven Approach,,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",authors,validation
+DOC-0765,document_0765.txt,Design and Assessment of student internship experience,Sana Rao; Ibrahim Saxena; Pooja Malhotra,2025-12-03,AIML,"internship, software development, teamwork",,validation
+DOC-0766,document_0766.txt,Water Quality Classification,Diya Chatterjee; Meera Iyer; Vivaan Patel,2024-07-15,AIML,"water quality, machine learning, environment",,validation
+DOC-0767,document_0767.txt,Smart Waste Collection — A Prototype Study,Ananya Mehta; Saira Saxena; Zoya Joshi; Saira Rao,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,validation
+DOC-0768,document_0768.txt,An Evaluation of assistive navigation prototype,,2025-12-03,Data Science,"accessibility, mobile computing, navigation",authors,validation
+DOC-0769,document_0769.txt,Solar Power Output Estimation Using a Data-Driven Approach,Ibrahim Bhat; Manav Kulkarni; Ishita Chatterjee,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,validation
+DOC-0770,document_0770.txt,Design and Assessment of library resource recommendation,Aarav Joshi; Ananya Patel; Suhana Mehta,2024-07,Data Science,"recommendation systems, information retrieval, ranking",,validation
+DOC-0771,document_0771.txt,Crop Disease Detection,Arjun Mehta,2024-07-15,Data Science,"computer vision, crop disease, agriculture",,validation
+DOC-0772,document_0772.txt,Urban Traffic Flow Forecasting — A Prototype Study,Kavya Chatterjee; Neel Menon,2025-12-03,Computer Science,,keywords,validation
+DOC-0773,document_0773.txt,An Evaluation of low-cost air quality monitoring,Harsh Sharma; Aarav Pillai; Dev Mehta,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,validation
+DOC-0774,document_0774.txt,Campus Energy Analytics Using a Data-Driven Approach,Aditya D'Souza; Yash Shetty,2024-07-15,Computer Science,"energy efficiency, sustainability, building analytics",,validation
+DOC-0775,document_0775.txt,Design and Assessment of student internship experience,Meera Menon,2024-07-15,Information Science,"internship, software development, teamwork",,validation
+DOC-0776,document_0776.txt,,Ibrahim Verma; Rohan Mehta; Zoya Malhotra,,AIML,"water quality, machine learning, environment",title; date,validation
+DOC-0777,document_0777.txt,Smart Waste Collection — A Prototype Study,Om Fernandes,2025-12-03,Electrical Engineering,"IoT, waste management, route optimisation",,validation
+DOC-0778,document_0778.txt,An Evaluation of assistive navigation prototype,Reyansh Bose; Tanvi Bose,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,validation
+DOC-0779,document_0779.txt,Solar Power Output Estimation Using a Data-Driven Approach,Vivaan Kapoor; Manav Kapoor; Ananya Rao; Neel Sharma,2024-07-15,Electrical Engineering,,keywords,validation
+DOC-0780,document_0780.txt,Design and Assessment of library resource recommendation,Aditya Naidu; Suhana Iyer,,AIML,"recommendation systems, information retrieval, ranking",date,validation
+DOC-0781,document_0781.txt,Crop Disease Detection,Vivaan Patel; Tanvi D'Souza,2025-12-03,AIML,"computer vision, crop disease, agriculture",,validation
+DOC-0782,document_0782.txt,Urban Traffic Flow Forecasting — A Prototype Study,Om Rao; Mira Chatterjee; Ananya Reddy,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,validation
+DOC-0783,document_0783.txt,An Evaluation of low-cost air quality monitoring,Suhana Khan; Dev Menon,2025-12-03,AIML,"IoT, sensors, air quality, embedded systems",,validation
+DOC-0784,document_0784.txt,Campus Energy Analytics Using a Data-Driven Approach,,2024-07,Data Science,"energy efficiency, sustainability, building analytics",authors,validation
+DOC-0785,document_0785.txt,Design and Assessment of student internship experience,Saira Menon; Diya Mehta; Pooja Mehta; Yash Mehta,2025-12-03,Information Science,"internship, software development, teamwork",,validation
+DOC-0786,document_0786.txt,Water Quality Classification,Tanvi Kulkarni; Suhana Bose; Neel Bhat,2024-07-15,Data Science,"water quality, machine learning, environment",,validation
+DOC-0787,document_0787.txt,Smart Waste Collection — A Prototype Study,Tanvi Mehta; Tara Saxena; Saira Kulkarni,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,validation
+DOC-0788,document_0788.txt,An Evaluation of assistive navigation prototype,Zoya Kulkarni; Mira Iyer; Manav Reddy; Pranav Shetty,,Information Science,"accessibility, mobile computing, navigation",date,validation
+DOC-0789,document_0789.txt,Solar Power Output Estimation Using a Data-Driven Approach,Neel Verma; Aisha Iyer; Pooja Kapoor; Arjun Desai,2024-07-15,Mechanical Engineering,"renewable energy, solar power, forecasting",,validation
+DOC-0790,document_0790.txt,Design and Assessment of library resource recommendation,Suhana Desai; Dev Nair; Farhan Bose,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,validation
+DOC-0791,document_0791.txt,Crop Disease Detection,Aisha Rao,2024-07,AIML,"computer vision, crop disease, agriculture",,validation
+DOC-0792,document_0792.txt,Urban Traffic Flow Forecasting — A Prototype Study,Ishita Malhotra; Yash Iyer; Rahul D'Souza; Neel D'Souza,2024-07-15,Data Science,"time series, traffic prediction, smart city",,validation
+DOC-0793,document_0793.txt,An Evaluation of low-cost air quality monitoring,Nisha Verma; Ira Kulkarni; Fatima Iyer,2024-07,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,validation
+DOC-0794,document_0794.txt,Campus Energy Analytics Using a Data-Driven Approach,Tara Bose; Zoya Nair,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,validation
+DOC-0795,document_0795.txt,Design and Assessment of student internship experience,Nisha Khan; Arjun Kapoor; Suhana Pillai,2025-12-03,Information Science,"internship, software development, teamwork",,validation
+DOC-0796,document_0796.txt,Water Quality Classification,Rahul Pillai,2024-07-15,AIML,,keywords,validation
+DOC-0797,document_0797.txt,Smart Waste Collection — A Prototype Study,Manav Nair; Kavya Shetty; Tanvi Naidu,2024-07,Computer Science,"IoT, waste management, route optimisation",,validation
+DOC-0798,document_0798.txt,An Evaluation of assistive navigation prototype,Reyansh Fernandes; Om Ghosh; Reyansh Iyer,2024-07,AIML,,keywords,validation
+DOC-0799,document_0799.txt,Solar Power Output Estimation Using a Data-Driven Approach,Neel Reddy,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,validation
+DOC-0800,document_0800.txt,Design and Assessment of library resource recommendation,,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",authors,validation
+DOC-0801,document_0801.txt,Crop Disease Detection,Rahul Reddy; Kiara Iyer; Yash Fernandes,2024-07-15,Electrical Engineering,"computer vision, crop disease, agriculture",,validation
+DOC-0802,document_0802.txt,Urban Traffic Flow Forecasting — A Prototype Study,Neel Das; Mira Rao,2025-12-03,Computer Science,"time series, traffic prediction, smart city",,validation
+DOC-0803,document_0803.txt,An Evaluation of low-cost air quality monitoring,Vivaan Das; Tara Shetty; Meera Desai,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,validation
+DOC-0804,document_0804.txt,Campus Energy Analytics Using a Data-Driven Approach,Ibrahim Pillai; Harsh Kapoor; Zoya Shetty,2025-12-03,Mechanical Engineering,"energy efficiency, sustainability, building analytics",,validation
+DOC-0805,document_0805.txt,Design and Assessment of student internship experience,Diya Joshi; Ibrahim Reddy; Sana D'Souza,2025-12-03,Information Science,"internship, software development, teamwork",,validation
+DOC-0806,document_0806.txt,Water Quality Classification,Arjun Joshi,2024-07-15,AIML,"water quality, machine learning, environment",,validation
+DOC-0807,document_0807.txt,Smart Waste Collection — A Prototype Study,Neel Joshi; Diya Rao; Harsh Verma,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,validation
+DOC-0808,document_0808.txt,An Evaluation of assistive navigation prototype,Ishita Das; Ananya Shetty,2025-12-03,Information Science,,keywords,validation
+DOC-0809,document_0809.txt,Solar Power Output Estimation Using a Data-Driven Approach,Vivaan Menon; Meera Das,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,validation
+DOC-0810,document_0810.txt,Design and Assessment of library resource recommendation,Harsh Sharma; Neel Kulkarni,2024-07-15,Mechanical Engineering,"recommendation systems, information retrieval, ranking",,validation
+DOC-0811,document_0811.txt,Crop Disease Detection,Neel Kapoor,2024-07-15,AIML,"computer vision, crop disease, agriculture",,validation
+DOC-0812,document_0812.txt,Urban Traffic Flow Forecasting — A Prototype Study,Rahul Sharma; Reyansh Desai; Diya D'Souza,2024-07,Computer Science,"time series, traffic prediction, smart city",,validation
+DOC-0813,document_0813.txt,An Evaluation of low-cost air quality monitoring,Sana Ghosh,2024-07-15,AIML,"IoT, sensors, air quality, embedded systems",,validation
+DOC-0814,document_0814.txt,Campus Energy Analytics Using a Data-Driven Approach,Suhana Nair,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,validation
+DOC-0815,document_0815.txt,Design and Assessment of student internship experience,Kiara Joshi; Tara Malhotra; Tara Mehta,2025-12-03,Information Science,"internship, software development, teamwork",,validation
+DOC-0816,document_0816.txt,Water Quality Classification,Pooja Bose; Ananya Reddy; Fatima Kulkarni,2024-07-15,AIML,"water quality, machine learning, environment",,validation
+DOC-0817,document_0817.txt,Smart Waste Collection — A Prototype Study,Diya Ghosh; Vivaan Patel; Arjun Nair,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,validation
+DOC-0818,document_0818.txt,An Evaluation of assistive navigation prototype,Ishita Chatterjee; Kavya Iyer; Manav Patel; Kavya Nair,2024-07,Information Science,"accessibility, mobile computing, navigation",,validation
+DOC-0819,document_0819.txt,Solar Power Output Estimation Using a Data-Driven Approach,Kavya Desai; Rahul Verma; Tanvi Bhat,2024-07-15,Computer Science,"renewable energy, solar power, forecasting",,validation
+DOC-0820,document_0820.txt,Design and Assessment of library resource recommendation,Ananya Verma; Ishita Reddy,2024-07-15,Data Science,,keywords,validation
+DOC-0821,document_0821.txt,Crop Disease Detection,Nisha Patel; Om Menon,2024-07-15,AIML,"computer vision, crop disease, agriculture",,validation
+DOC-0822,document_0822.txt,Urban Traffic Flow Forecasting — A Prototype Study,Yash Shetty; Rahul Saxena,2024-07-15,Data Science,"time series, traffic prediction, smart city",,validation
+DOC-0823,document_0823.txt,An Evaluation of low-cost air quality monitoring,Meera Pillai; Neel Kulkarni; Saira Khan,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,validation
+DOC-0824,document_0824.txt,Campus Energy Analytics Using a Data-Driven Approach,Om Malhotra; Rohan Malhotra; Reyansh Kapoor,,Data Science,"energy efficiency, sustainability, building analytics",date,validation
+DOC-0825,document_0825.txt,Design and Assessment of student internship experience,Aarav Desai; Fatima D'Souza; Aditya Mehta,2024-07-15,Electronics and Communication,"internship, software development, teamwork",,validation
+DOC-0826,document_0826.txt,Water Quality Classification,Nisha Chatterjee,2024-07-15,AIML,"water quality, machine learning, environment",,validation
+DOC-0827,document_0827.txt,Smart Waste Collection — A Prototype Study,Pranav Patel; Diya Shetty; Saira Patel,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,validation
+DOC-0828,document_0828.txt,An Evaluation of assistive navigation prototype,Manav Patel,2024-07-15,Information Science,,keywords,validation
+DOC-0829,document_0829.txt,Solar Power Output Estimation Using a Data-Driven Approach,Ira Reddy; Pranav Patel; Ibrahim Fernandes,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,validation
+DOC-0830,document_0830.txt,Design and Assessment of library resource recommendation,Neel Pillai; Ibrahim Rao,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,validation
+DOC-0831,document_0831.txt,Crop Disease Detection,Meera Fernandes; Tanvi Bose,2024-07-15,Electrical Engineering,"computer vision, crop disease, agriculture",,validation
+DOC-0832,document_0832.txt,Urban Traffic Flow Forecasting — A Prototype Study,,2025-12-03,Computer Science,"time series, traffic prediction, smart city",authors,validation
+DOC-0833,document_0833.txt,An Evaluation of low-cost air quality monitoring,Harsh Menon; Aditya Das; Arjun Kapoor,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,validation
+DOC-0834,document_0834.txt,Campus Energy Analytics Using a Data-Driven Approach,Kavya Khan; Dev Khan,2024-07-15,Electrical Engineering,"energy efficiency, sustainability, building analytics",,validation
+DOC-0835,document_0835.txt,Design and Assessment of student internship experience,Diya Kulkarni; Tara Das; Reyansh Nair,2024-07,Information Science,"internship, software development, teamwork",,validation
+DOC-0836,document_0836.txt,Water Quality Classification,Sana Saxena,,AIML,"water quality, machine learning, environment",date,validation
+DOC-0837,document_0837.txt,Smart Waste Collection — A Prototype Study,Nisha Nair; Tara Joshi,2025-12-03,Information Science,"IoT, waste management, route optimisation",,validation
+DOC-0838,document_0838.txt,An Evaluation of assistive navigation prototype,Aditya Mehta,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,validation
+DOC-0839,document_0839.txt,Solar Power Output Estimation Using a Data-Driven Approach,Saira Reddy; Ishita Iyer,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,validation
+DOC-0840,document_0840.txt,Design and Assessment of library resource recommendation,Nisha Kapoor; Ira Reddy; Neel Fernandes,2024-07-15,,"recommendation systems, information retrieval, ranking",department,validation
+DOC-0841,document_0841.txt,Crop Disease Detection,Kabir Reddy,2025-12-03,AIML,"computer vision, crop disease, agriculture",,validation
+DOC-0842,document_0842.txt,Urban Traffic Flow Forecasting — A Prototype Study,Ishita Mehta; Mira Patel,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,validation
+DOC-0843,document_0843.txt,An Evaluation of low-cost air quality monitoring,Arjun Sharma; Saira Khan; Fatima Shetty; Mira Patel,2024-07-15,Data Science,"IoT, sensors, air quality, embedded systems",,validation
+DOC-0844,document_0844.txt,Campus Energy Analytics Using a Data-Driven Approach,Rahul Chatterjee; Ira Shetty; Arjun Naidu,2024-07-15,,"energy efficiency, sustainability, building analytics",department,validation
+DOC-0845,document_0845.txt,Design and Assessment of student internship experience,Vivaan Mehta; Fatima Desai,2024-07-15,Information Science,"internship, software development, teamwork",,validation
+DOC-0846,document_0846.txt,Water Quality Classification,Kabir Chatterjee; Kavya Rao; Aisha Bhat; Neel Kapoor,2024-07,Computer Science,"water quality, machine learning, environment",,validation
+DOC-0847,document_0847.txt,Smart Waste Collection — A Prototype Study,Vivaan Menon; Kiara Bose,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,validation
+DOC-0848,document_0848.txt,An Evaluation of assistive navigation prototype,Saira Chatterjee; Manav Naidu; Sana Rao,2024-07-15,,"accessibility, mobile computing, navigation",department,validation
+DOC-0849,document_0849.txt,Solar Power Output Estimation Using a Data-Driven Approach,Zoya Desai; Tanvi Das; Harsh Pillai,2025-12-03,AIML,"renewable energy, solar power, forecasting",,validation
+DOC-0850,document_0850.txt,Design and Assessment of library resource recommendation,Neel Das; Farhan Saxena; Reyansh Patel,2024-07,Data Science,"recommendation systems, information retrieval, ranking",,validation
+DOC-0851,document_0851.txt,Crop Disease Detection,Ishita Nair,2025-12-03,AIML,"computer vision, crop disease, agriculture",,test
+DOC-0852,document_0852.txt,Urban Traffic Flow Forecasting — A Prototype Study,Dev Naidu; Aarav Fernandes,2024-07-15,Mechanical Engineering,"time series, traffic prediction, smart city",,test
+DOC-0853,document_0853.txt,An Evaluation of low-cost air quality monitoring,Neel Verma; Diya Patel; Aisha Fernandes,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,test
+DOC-0854,document_0854.txt,Campus Energy Analytics Using a Data-Driven Approach,Vivaan Khan,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,test
+DOC-0855,document_0855.txt,Design and Assessment of student internship experience,Kabir Naidu; Ishita Saxena,2024-07-15,Mechanical Engineering,,keywords,test
+DOC-0856,document_0856.txt,Water Quality Classification,,2024-07-15,AIML,"water quality, machine learning, environment",authors,test
+DOC-0857,document_0857.txt,Smart Waste Collection — A Prototype Study,Zoya Naidu; Aarav Saxena; Dev Naidu,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,test
+DOC-0858,document_0858.txt,An Evaluation of assistive navigation prototype,Diya Ghosh; Arjun Nair; Manav Shetty,2024-07-15,Information Science,"accessibility, mobile computing, navigation",,test
+DOC-0859,document_0859.txt,Solar Power Output Estimation Using a Data-Driven Approach,Sana Nair; Zoya D'Souza; Suhana Chatterjee; Neel Naidu,2024-07,Electrical Engineering,"renewable energy, solar power, forecasting",,test
+DOC-0860,document_0860.txt,Design and Assessment of library resource recommendation,Farhan Khan,2025-12-03,,"recommendation systems, information retrieval, ranking",department,test
+DOC-0861,document_0861.txt,Crop Disease Detection,Meera Joshi; Vivaan Das,2025-12-03,AIML,"computer vision, crop disease, agriculture",,test
+DOC-0862,document_0862.txt,Urban Traffic Flow Forecasting — A Prototype Study,Ishita Joshi; Sana Shetty; Nisha Das,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,test
+DOC-0863,document_0863.txt,An Evaluation of low-cost air quality monitoring,Manav Naidu; Manav Kapoor; Aditya Nair,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,test
+DOC-0864,document_0864.txt,Campus Energy Analytics Using a Data-Driven Approach,Harsh Kapoor,2025-12-03,,"energy efficiency, sustainability, building analytics",department,test
+DOC-0865,document_0865.txt,Design and Assessment of student internship experience,Pranav Shetty,2024-07-15,Information Science,"internship, software development, teamwork",,test
+DOC-0866,document_0866.txt,Water Quality Classification,Suhana Bose; Manav Kapoor,2025-12-03,AIML,"water quality, machine learning, environment",,test
+DOC-0867,document_0867.txt,Smart Waste Collection — A Prototype Study,Aisha Malhotra,2024-07-15,Electrical Engineering,"IoT, waste management, route optimisation",,test
+DOC-0868,document_0868.txt,An Evaluation of assistive navigation prototype,Rahul Reddy; Meera Kulkarni; Pranav Bhat; Kavya Khan,2024-07-15,,"accessibility, mobile computing, navigation",department,test
+DOC-0869,document_0869.txt,Solar Power Output Estimation Using a Data-Driven Approach,Diya Khan; Suhana Shetty,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,test
+DOC-0870,document_0870.txt,Design and Assessment of library resource recommendation,Ananya Sharma; Neel Malhotra; Aarav Naidu,2025-12-03,Mechanical Engineering,"recommendation systems, information retrieval, ranking",,test
+DOC-0871,document_0871.txt,Crop Disease Detection,Fatima Iyer; Om Bose; Kiara Kapoor,2025-12-03,AIML,"computer vision, crop disease, agriculture",,test
+DOC-0872,document_0872.txt,Urban Traffic Flow Forecasting — A Prototype Study,Yash Fernandes; Mira Mehta; Kiara Khan; Aarav Kapoor,2024-07-15,Computer Science,,keywords,test
+DOC-0873,document_0873.txt,,Neel Fernandes; Pooja Sharma; Manav Kulkarni,2024-07-15,Information Science,"IoT, sensors, air quality, embedded systems",title,test
+DOC-0874,document_0874.txt,Campus Energy Analytics Using a Data-Driven Approach,Yash Bhat; Manav Chatterjee; Ananya Bose; Meera Ghosh,2024-07-15,Computer Science,"energy efficiency, sustainability, building analytics",,test
+DOC-0875,document_0875.txt,Design and Assessment of student internship experience,Ishita Patel; Manav Desai,2024-07-15,Information Science,"internship, software development, teamwork",,test
+DOC-0876,document_0876.txt,Water Quality Classification,Kavya Ghosh; Sana Reddy; Om Pillai,2024-07-15,Information Science,,keywords,test
+DOC-0877,document_0877.txt,Smart Waste Collection — A Prototype Study,Meera Rao,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,test
+DOC-0878,document_0878.txt,An Evaluation of assistive navigation prototype,Rahul Chatterjee; Aisha Pillai,2025-12-03,Information Science,"accessibility, mobile computing, navigation",,test
+DOC-0879,document_0879.txt,Solar Power Output Estimation Using a Data-Driven Approach,Tara Malhotra,2025-12-03,Information Science,"renewable energy, solar power, forecasting",,test
+DOC-0880,document_0880.txt,Design and Assessment of library resource recommendation,,2024-07,Data Science,"recommendation systems, information retrieval, ranking",authors,test
+DOC-0881,document_0881.txt,Crop Disease Detection,Aisha Joshi; Tara Chatterjee; Pranav Joshi,2024-07-15,AIML,"computer vision, crop disease, agriculture",,test
+DOC-0882,document_0882.txt,Urban Traffic Flow Forecasting — A Prototype Study,Aarav Mehta,2025-12-03,Computer Science,"time series, traffic prediction, smart city",,test
+DOC-0883,document_0883.txt,An Evaluation of low-cost air quality monitoring,Manav Chatterjee,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,test
+DOC-0884,document_0884.txt,Campus Energy Analytics Using a Data-Driven Approach,Ananya Chatterjee; Meera Malhotra; Om Bhat; Saira Verma,2024-07-15,,"energy efficiency, sustainability, building analytics",department,test
+DOC-0885,document_0885.txt,Design and Assessment of student internship experience,Zoya Nair; Reyansh Naidu,2024-07-15,Mechanical Engineering,"internship, software development, teamwork",,test
+DOC-0886,document_0886.txt,Water Quality Classification,Sana Khan; Sana Pillai,2024-07-15,AIML,"water quality, machine learning, environment",,test
+DOC-0887,document_0887.txt,Smart Waste Collection — A Prototype Study,Pranav Fernandes; Saira Sharma,2024-07,Computer Science,"IoT, waste management, route optimisation",,test
+DOC-0888,document_0888.txt,An Evaluation of assistive navigation prototype,Farhan Verma; Ananya Reddy,2024-07-15,AIML,,keywords,test
+DOC-0889,document_0889.txt,Solar Power Output Estimation Using a Data-Driven Approach,Kavya Bose; Harsh Naidu,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,test
+DOC-0890,document_0890.txt,Design and Assessment of library resource recommendation,Zoya Kulkarni; Rahul Kapoor,2025-12-03,Data Science,"recommendation systems, information retrieval, ranking",,test
+DOC-0891,document_0891.txt,Crop Disease Detection,Aisha Malhotra; Vivaan Patel,2024-07-15,Computer Science,"computer vision, crop disease, agriculture",,test
+DOC-0892,document_0892.txt,Urban Traffic Flow Forecasting — A Prototype Study,Pooja Desai; Ira Iyer,2024-07-15,Computer Science,,keywords,test
+DOC-0893,document_0893.txt,An Evaluation of low-cost air quality monitoring,Rohan Das; Vivaan Shetty; Neel Mehta,2024-07-15,Electronics and Communication,,keywords,test
+DOC-0894,document_0894.txt,Campus Energy Analytics Using a Data-Driven Approach,Aisha D'Souza; Arjun Menon; Arjun Kulkarni; Nisha Kapoor,2025-12-03,Information Science,"energy efficiency, sustainability, building analytics",,test
+DOC-0895,document_0895.txt,Design and Assessment of student internship experience,Manav Verma; Dev Bhat; Aisha Chatterjee,2024-07-15,Information Science,"internship, software development, teamwork",,test
+DOC-0896,document_0896.txt,Water Quality Classification,,2024-07-15,AIML,"water quality, machine learning, environment",authors,test
+DOC-0897,document_0897.txt,Smart Waste Collection — A Prototype Study,Om Joshi; Suhana Sharma,2024-07-15,Electronics and Communication,"IoT, waste management, route optimisation",,test
+DOC-0898,document_0898.txt,An Evaluation of assistive navigation prototype,Ira Khan; Diya Chatterjee; Vivaan Shetty,2025-12-03,Information Science,"accessibility, mobile computing, navigation",,test
+DOC-0899,document_0899.txt,Solar Power Output Estimation Using a Data-Driven Approach,Harsh Nair,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,test
+DOC-0900,document_0900.txt,Design and Assessment of library resource recommendation,Sana Shetty; Reyansh Khan; Yash Rao,2025-12-03,Electronics and Communication,,keywords,test
+DOC-0901,document_0901.txt,Crop Disease Detection,Kiara Sharma; Kavya Bose; Harsh Menon,2024-07-15,AIML,"computer vision, crop disease, agriculture",,test
+DOC-0902,document_0902.txt,Urban Traffic Flow Forecasting — A Prototype Study,Saira Chatterjee; Zoya Joshi,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,test
+DOC-0903,document_0903.txt,An Evaluation of low-cost air quality monitoring,Pooja Fernandes,2024-07-15,Electrical Engineering,"IoT, sensors, air quality, embedded systems",,test
+DOC-0904,document_0904.txt,Campus Energy Analytics Using a Data-Driven Approach,Farhan Verma; Kavya Naidu; Fatima Nair,2024-07,Data Science,,keywords,test
+DOC-0905,document_0905.txt,Design and Assessment of student internship experience,Om Joshi; Tara Mehta; Tara Reddy,2025-12-03,Information Science,"internship, software development, teamwork",,test
+DOC-0906,document_0906.txt,Water Quality Classification,Neel Kapoor; Mira Bhat; Manav Naidu; Fatima Mehta,2024-07-15,Mechanical Engineering,"water quality, machine learning, environment",,test
+DOC-0907,document_0907.txt,Smart Waste Collection — A Prototype Study,Pranav Khan; Kavya Sharma,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,test
+DOC-0908,document_0908.txt,An Evaluation of assistive navigation prototype,Yash Mehta; Zoya Nair,2025-12-03,,"accessibility, mobile computing, navigation",department,test
+DOC-0909,document_0909.txt,Solar Power Output Estimation Using a Data-Driven Approach,Tanvi Kapoor; Kiara Desai,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,test
+DOC-0910,document_0910.txt,Design and Assessment of library resource recommendation,Aditya Khan; Om Rao; Harsh Khan; Fatima D'Souza,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",,test
+DOC-0911,document_0911.txt,Crop Disease Detection,Manav Desai; Ishita Nair; Pranav Bhat,2024-07-15,AIML,"computer vision, crop disease, agriculture",,test
+DOC-0912,document_0912.txt,Urban Traffic Flow Forecasting — A Prototype Study,Mira Das,2025-12-03,AIML,"time series, traffic prediction, smart city",,test
+DOC-0913,document_0913.txt,An Evaluation of low-cost air quality monitoring,Kiara Naidu; Ishita Rao; Kabir Malhotra,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,test
+DOC-0914,document_0914.txt,Campus Energy Analytics Using a Data-Driven Approach,Rohan Shetty; Zoya Das; Sana Menon,2024-07-15,Data Science,"energy efficiency, sustainability, building analytics",,test
+DOC-0915,document_0915.txt,Design and Assessment of student internship experience,Fatima Pillai; Suhana Patel,2025-12-03,AIML,"internship, software development, teamwork",,test
+DOC-0916,document_0916.txt,Water Quality Classification,Kabir Rao; Rahul Kapoor; Harsh Mehta; Tara Bose,,AIML,"water quality, machine learning, environment",date,test
+DOC-0917,document_0917.txt,Smart Waste Collection — A Prototype Study,Neel Nair; Rahul Nair,2024-07,Computer Science,"IoT, waste management, route optimisation",,test
+DOC-0918,document_0918.txt,An Evaluation of assistive navigation prototype,Mira Sharma; Pranav Kapoor; Suhana Iyer; Ishita Malhotra,2024-07-15,Electronics and Communication,"accessibility, mobile computing, navigation",,test
+DOC-0919,document_0919.txt,Solar Power Output Estimation Using a Data-Driven Approach,Dev Nair; Kabir Kapoor; Manav Naidu,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,test
+DOC-0920,document_0920.txt,Design and Assessment of library resource recommendation,Rohan Joshi; Suhana Kulkarni,,Data Science,"recommendation systems, information retrieval, ranking",date,test
+DOC-0921,document_0921.txt,Crop Disease Detection,Diya Kapoor; Sana Bose,2025-12-03,AIML,"computer vision, crop disease, agriculture",,test
+DOC-0922,document_0922.txt,Urban Traffic Flow Forecasting — A Prototype Study,Om Reddy; Reyansh Kapoor,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,test
+DOC-0923,document_0923.txt,An Evaluation of low-cost air quality monitoring,Tanvi Iyer,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,test
+DOC-0924,document_0924.txt,Campus Energy Analytics Using a Data-Driven Approach,Saira Das; Dev Pillai; Arjun Khan,,Electrical Engineering,"energy efficiency, sustainability, building analytics",date,test
+DOC-0925,document_0925.txt,Design and Assessment of student internship experience,Fatima Iyer; Sana Desai,2024-07-15,Information Science,"internship, software development, teamwork",,test
+DOC-0926,document_0926.txt,Water Quality Classification,Harsh Kulkarni; Mira Reddy; Fatima Das,2024-07,AIML,"water quality, machine learning, environment",,test
+DOC-0927,document_0927.txt,Smart Waste Collection — A Prototype Study,Neel Desai; Zoya Iyer; Vivaan Das,2024-07-15,Mechanical Engineering,"IoT, waste management, route optimisation",,test
+DOC-0928,document_0928.txt,An Evaluation of assistive navigation prototype,Vivaan Bhat; Aisha Shetty; Ishita Fernandes; Dev Malhotra,,Information Science,"accessibility, mobile computing, navigation",date,test
+DOC-0929,document_0929.txt,Solar Power Output Estimation Using a Data-Driven Approach,Ishita Reddy; Kavya Iyer; Pooja Desai,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,test
+DOC-0930,document_0930.txt,Design and Assessment of library resource recommendation,Saira Kulkarni; Rohan Kapoor; Farhan Verma,2024-07-15,Information Science,"recommendation systems, information retrieval, ranking",,test
+DOC-0931,document_0931.txt,Crop Disease Detection,Kiara Patel; Fatima Chatterjee; Yash Iyer,2024-07-15,AIML,"computer vision, crop disease, agriculture",,test
+DOC-0932,document_0932.txt,Urban Traffic Flow Forecasting — A Prototype Study,Aditya Nair; Arjun Chatterjee,2024-07-15,Computer Science,,keywords,test
+DOC-0933,document_0933.txt,An Evaluation of low-cost air quality monitoring,Dev Ghosh; Manav Saxena; Pranav Rao,2024-07-15,Computer Science,"IoT, sensors, air quality, embedded systems",,test
+DOC-0934,document_0934.txt,Campus Energy Analytics Using a Data-Driven Approach,Saira Khan; Aarav Rao; Suhana Mehta; Aarav Verma,2025-12-03,Data Science,"energy efficiency, sustainability, building analytics",,test
+DOC-0935,document_0935.txt,Design and Assessment of student internship experience,Neel Kapoor; Kavya Chatterjee,2024-07-15,Information Science,"internship, software development, teamwork",,test
+DOC-0936,document_0936.txt,Water Quality Classification,,2024-07-15,Electronics and Communication,"water quality, machine learning, environment",authors,test
+DOC-0937,document_0937.txt,Smart Waste Collection — A Prototype Study,Tanvi Khan; Harsh Bose,2025-12-03,Computer Science,"IoT, waste management, route optimisation",,test
+DOC-0938,document_0938.txt,An Evaluation of assistive navigation prototype,Kavya Saxena; Meera Iyer; Rahul Bose,2024-07,Information Science,"accessibility, mobile computing, navigation",,test
+DOC-0939,document_0939.txt,Solar Power Output Estimation Using a Data-Driven Approach,Ananya Desai; Vivaan Menon; Reyansh Pillai; Diya Kulkarni,2025-12-03,Data Science,"renewable energy, solar power, forecasting",,test
+DOC-0940,document_0940.txt,Design and Assessment of library resource recommendation,Dev Rao; Neel Iyer,2024-07-15,Data Science,,keywords,test
+DOC-0941,document_0941.txt,Crop Disease Detection,Harsh Khan,2024-07-15,AIML,"computer vision, crop disease, agriculture",,test
+DOC-0942,document_0942.txt,Urban Traffic Flow Forecasting — A Prototype Study,Neel Fernandes; Aarav Bhat,2024-07,Electrical Engineering,"time series, traffic prediction, smart city",,test
+DOC-0943,document_0943.txt,An Evaluation of low-cost air quality monitoring,Dev Fernandes; Ibrahim Shetty; Aarav Kapoor,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,test
+DOC-0944,document_0944.txt,Campus Energy Analytics Using a Data-Driven Approach,Reyansh Joshi; Om Iyer; Ibrahim Shetty,2025-12-03,,"energy efficiency, sustainability, building analytics",department,test
+DOC-0945,document_0945.txt,Design and Assessment of student internship experience,Dev Menon; Rohan Shetty; Dev Iyer,2024-07-15,AIML,"internship, software development, teamwork",,test
+DOC-0946,document_0946.txt,Water Quality Classification,Rohan Shetty; Ishita Kulkarni; Zoya Das; Tara Rao,2024-07,AIML,"water quality, machine learning, environment",,test
+DOC-0947,document_0947.txt,Smart Waste Collection — A Prototype Study,Tanvi Fernandes; Kiara Nair; Arjun Ghosh,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,test
+DOC-0948,document_0948.txt,An Evaluation of assistive navigation prototype,Mira Iyer; Farhan Bhat,,Electronics and Communication,"accessibility, mobile computing, navigation",date,test
+DOC-0949,document_0949.txt,Solar Power Output Estimation Using a Data-Driven Approach,Aarav Verma; Kiara Reddy; Vivaan Kulkarni; Pooja Verma,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,test
+DOC-0950,document_0950.txt,Design and Assessment of library resource recommendation,Kiara Khan,2024-07-15,Data Science,,keywords,test
+DOC-0951,document_0951.txt,Crop Disease Detection,Zoya Kapoor; Pranav Verma; Harsh Nair,2025-12-03,Computer Science,"computer vision, crop disease, agriculture",,test
+DOC-0952,document_0952.txt,Urban Traffic Flow Forecasting — A Prototype Study,Pranav Naidu; Rohan Shetty; Rohan Iyer,,Computer Science,"time series, traffic prediction, smart city",date,test
+DOC-0953,document_0953.txt,An Evaluation of low-cost air quality monitoring,Neel Khan,2025-12-03,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,test
+DOC-0954,document_0954.txt,Campus Energy Analytics Using a Data-Driven Approach,Ibrahim Fernandes; Rohan Mehta; Rohan Desai; Arjun Patel,2024-07,Computer Science,"energy efficiency, sustainability, building analytics",,test
+DOC-0955,document_0955.txt,Design and Assessment of student internship experience,Farhan Kulkarni; Tanvi Naidu; Neel Desai,2024-07-15,Information Science,"internship, software development, teamwork",,test
+DOC-0956,document_0956.txt,Water Quality Classification,Kiara Sharma; Harsh Mehta,2024-07-15,AIML,,keywords,test
+DOC-0957,document_0957.txt,Smart Waste Collection — A Prototype Study,Tanvi Nair; Zoya Mehta; Ira Rao; Saira Saxena,2025-12-03,Electronics and Communication,"IoT, waste management, route optimisation",,test
+DOC-0958,document_0958.txt,An Evaluation of assistive navigation prototype,Arjun Khan; Kavya Desai; Neel Desai,2025-12-03,Information Science,"accessibility, mobile computing, navigation",,test
+DOC-0959,document_0959.txt,Solar Power Output Estimation Using a Data-Driven Approach,Neel Khan; Pooja Kulkarni; Om Mehta,2025-12-03,Electrical Engineering,"renewable energy, solar power, forecasting",,test
+DOC-0960,document_0960.txt,Design and Assessment of library resource recommendation,Aarav Ghosh; Manav D'Souza,2025-12-03,Electronics and Communication,,keywords,test
+DOC-0961,document_0961.txt,Crop Disease Detection,Aarav Menon,2024-07-15,AIML,"computer vision, crop disease, agriculture",,test
+DOC-0962,document_0962.txt,Urban Traffic Flow Forecasting — A Prototype Study,Kavya Nair; Pranav Kulkarni; Kabir Sharma,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,test
+DOC-0963,document_0963.txt,An Evaluation of low-cost air quality monitoring,Diya Iyer; Aditya Rao; Ishita Patel; Ira D'Souza,2025-12-03,Mechanical Engineering,"IoT, sensors, air quality, embedded systems",,test
+DOC-0964,document_0964.txt,Campus Energy Analytics Using a Data-Driven Approach,Yash Saxena; Fatima Bhat; Ishita Nair,,Data Science,"energy efficiency, sustainability, building analytics",date,test
+DOC-0965,document_0965.txt,Design and Assessment of student internship experience,Tara Khan; Kiara Iyer; Kavya Verma,2024-07-15,Information Science,"internship, software development, teamwork",,test
+DOC-0966,document_0966.txt,Water Quality Classification,Suhana Verma; Kavya Malhotra,2024-07-15,Electronics and Communication,"water quality, machine learning, environment",,test
+DOC-0967,document_0967.txt,Smart Waste Collection — A Prototype Study,Mira Iyer,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,test
+DOC-0968,document_0968.txt,An Evaluation of assistive navigation prototype,Vivaan Bose; Tara Naidu; Diya Reddy,2025-12-03,Information Science,,keywords,test
+DOC-0969,document_0969.txt,Solar Power Output Estimation Using a Data-Driven Approach,Ibrahim Fernandes; Fatima Kapoor,2024-07-15,AIML,,keywords,test
+DOC-0970,document_0970.txt,,Zoya Joshi; Ira Joshi,2025-12-03,Data Science,"recommendation systems, information retrieval, ranking",title,test
+DOC-0971,document_0971.txt,Crop Disease Detection,Arjun Saxena; Zoya Rao,2025-12-03,AIML,"computer vision, crop disease, agriculture",,test
+DOC-0972,document_0972.txt,Urban Traffic Flow Forecasting — A Prototype Study,Aisha Das; Kabir Shetty; Ishita Joshi,2024-07-15,Data Science,"time series, traffic prediction, smart city",,test
+DOC-0973,document_0973.txt,An Evaluation of low-cost air quality monitoring,Sana Bhat; Saira Desai,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,test
+DOC-0974,document_0974.txt,Campus Energy Analytics Using a Data-Driven Approach,Kavya Sharma; Ibrahim Joshi,2024-07,Data Science,"energy efficiency, sustainability, building analytics",,test
+DOC-0975,document_0975.txt,Design and Assessment of student internship experience,Reyansh Sharma; Farhan Naidu; Ananya Patel; Nisha Das,2024-07-15,Mechanical Engineering,"internship, software development, teamwork",,test
+DOC-0976,document_0976.txt,Water Quality Classification,Diya Mehta; Zoya Sharma; Harsh Sharma,2025-12-03,AIML,"water quality, machine learning, environment",,test
+DOC-0977,document_0977.txt,Smart Waste Collection — A Prototype Study,Ananya Verma,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,test
+DOC-0978,document_0978.txt,An Evaluation of assistive navigation prototype,Rahul Kapoor; Kavya Malhotra,2024-07-15,Electronics and Communication,"accessibility, mobile computing, navigation",,test
+DOC-0979,document_0979.txt,Solar Power Output Estimation Using a Data-Driven Approach,Yash Khan; Neel Verma; Ishita Chatterjee; Kiara Fernandes,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,test
+DOC-0980,document_0980.txt,Design and Assessment of library resource recommendation,,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",authors,test
+DOC-0981,document_0981.txt,Crop Disease Detection,Dev Menon; Dev Sharma; Sana D'Souza; Pooja Bose,2025-12-03,Computer Science,"computer vision, crop disease, agriculture",,test
+DOC-0982,document_0982.txt,Urban Traffic Flow Forecasting — A Prototype Study,Aditya Iyer,2024-07-15,Computer Science,"time series, traffic prediction, smart city",,test
+DOC-0983,document_0983.txt,An Evaluation of low-cost air quality monitoring,Pooja Iyer; Yash Das,2024-07-15,Electronics and Communication,"IoT, sensors, air quality, embedded systems",,test
+DOC-0984,document_0984.txt,Campus Energy Analytics Using a Data-Driven Approach,,2024-07-15,Electrical Engineering,"energy efficiency, sustainability, building analytics",authors,test
+DOC-0985,document_0985.txt,Design and Assessment of student internship experience,Ibrahim Chatterjee; Ira Pillai; Farhan Joshi,2024-07-15,Information Science,"internship, software development, teamwork",,test
+DOC-0986,document_0986.txt,Water Quality Classification,Rahul Ghosh; Rahul Reddy; Sana Saxena; Aditya Bhat,2024-07,AIML,"water quality, machine learning, environment",,test
+DOC-0987,document_0987.txt,Smart Waste Collection — A Prototype Study,Meera Pillai; Tanvi Bose; Zoya Shetty,2024-07-15,Information Science,"IoT, waste management, route optimisation",,test
+DOC-0988,document_0988.txt,An Evaluation of assistive navigation prototype,,2024-07-15,Information Science,,authors; keywords,test
+DOC-0989,document_0989.txt,Solar Power Output Estimation Using a Data-Driven Approach,Zoya Bose; Arjun Naidu; Fatima Das,2024-07-15,Electrical Engineering,"renewable energy, solar power, forecasting",,test
+DOC-0990,document_0990.txt,Design and Assessment of library resource recommendation,Reyansh Mehta,2024-07,AIML,"recommendation systems, information retrieval, ranking",,test
+DOC-0991,document_0991.txt,Crop Disease Detection,Sana Shetty; Ishita Saxena,2024-07-15,AIML,"computer vision, crop disease, agriculture",,test
+DOC-0992,document_0992.txt,Urban Traffic Flow Forecasting — A Prototype Study,Aarav Pillai; Vivaan Das; Meera Iyer,2024-07-15,Computer Science,,keywords,test
+DOC-0993,document_0993.txt,An Evaluation of low-cost air quality monitoring,Meera Saxena; Ibrahim Reddy,2024-07-15,AIML,"IoT, sensors, air quality, embedded systems",,test
+DOC-0994,document_0994.txt,Campus Energy Analytics Using a Data-Driven Approach,Rohan Kulkarni; Ibrahim Pillai; Saira Menon,2025-12-03,Data Science,"energy efficiency, sustainability, building analytics",,test
+DOC-0995,document_0995.txt,Design and Assessment of student internship experience,Farhan Desai; Reyansh Rao; Farhan Kapoor,2024-07-15,Information Science,"internship, software development, teamwork",,test
+DOC-0996,document_0996.txt,Water Quality Classification,Neel Chatterjee; Dev Malhotra; Kabir Khan,2024-07-15,AIML,,keywords,test
+DOC-0997,document_0997.txt,Smart Waste Collection — A Prototype Study,Vivaan Pillai; Tanvi Joshi; Rahul D'Souza,2024-07-15,Computer Science,"IoT, waste management, route optimisation",,test
+DOC-0998,document_0998.txt,An Evaluation of assistive navigation prototype,Sana Bose; Tara D'Souza; Ibrahim Mehta,2024-07,Information Science,"accessibility, mobile computing, navigation",,test
+DOC-0999,document_0999.txt,Solar Power Output Estimation Using a Data-Driven Approach,Rahul Nair; Nisha Reddy; Rahul Desai,2025-12-03,AIML,"renewable energy, solar power, forecasting",,test
+DOC-1000,document_1000.txt,Design and Assessment of library resource recommendation,,2024-07-15,Data Science,"recommendation systems, information retrieval, ranking",authors,test

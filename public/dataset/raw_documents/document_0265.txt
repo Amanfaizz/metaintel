@@ -1,0 +1,11 @@
+OVERVIEW
+This report summarises a software development internship, including assigned tasks, implementation work, collaboration and lessons learned. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+This document, titled Design and Assessment of student internship experience, was prepared by Kiara Menon, Pranav Kapoor, Ibrahim Fernandes and Om Iyer.
+
+It forms part of the work of the Information Science and Engineering and was submitted on 15th July 2024.
+
+ADDITIONAL NOTES
+A comparison example from the Computer Science and Engineering unit was discussed in the previous semester.
+
+The principal themes include internship, software development, teamwork.

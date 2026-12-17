@@ -1,0 +1,15 @@
+SUBMISSION RECORD
+Title entry — An Evaluation of assistive navigation prototype
+
+Contributor details were supplied by Rahul Chatterjee and Aisha Pillai.
+
+The document reached the department on 03 December 2025.
+
+This prototype explores accessible navigation support through location-aware guidance, interface feedback and user-centred design. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+Academic unit: Information Science and Engineering.
+
+ADDITIONAL NOTES
+Related work cites Dr. Kavita Rao (2021), a survey dated 12 January 2022 and a pilot exercise in March 2023.
+
+Focus areas: accessibility, mobile computing, navigation.

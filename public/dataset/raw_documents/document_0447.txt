@@ -1,0 +1,14 @@
+This proposal considers sensor-assisted waste-bin monitoring and collection-route planning to improve urban operations. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+The report is referred to in the project register as “Smart Waste Collection — A Prototype Study”.
+
+Administrative context: Information Science and Engineering.
+
+Prepared by Reyansh Sharma and Yash Rao.
+
+Register date: 2024/07/15.
+
+ADDITIONAL NOTES
+Acknowledgements mention laboratory coordinator Neha Iyer and reviewer S. Menon; these are not document contributors.
+
+This work is concerned with IoT, waste management, route optimisation.

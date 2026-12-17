@@ -1,0 +1,12 @@
+CROP DISEASE DETECTION
+
+Prepared by Neel Fernandes, Arjun Fernandes and Meera Das.
+
+Submitted to Artificial Intelligence and Machine Learning on July 15, 2024.
+
+This study explores image-based identification of crop diseases from leaf photographs, including image acquisition, preprocessing, feature representation and classification. The workflow records assumptions, input quality, evaluation criteria and limitations. The prototype requires further validation on larger and more diverse samples. Results should be interpreted in the context of the available observations.
+
+ADDITIONAL NOTES
+The background refers to a workshop held on 05/04/2022 and a paper by Arjun Mehta published in 2020.
+
+This work is concerned with computer vision, crop disease, agriculture.
