@@ -175,16 +175,36 @@ function parseJsonResponse(rawText: string, documentId: string): ExtractedMetada
   };
 }
 
-async function fetchWithRetry(url: string, init: RequestInit, retries = 2): Promise<Response> {
+async function fetchWithRetry(
+  url: string,
+  init: RequestInit,
+  retries = 2,
+  timeoutMs = 30000
+): Promise<Response> {
   let attempt = 0;
   while (true) {
-    const res = await fetch(url, init);
-    if ((res.status === 503 || res.status === 429) && attempt < retries) {
-      attempt++;
-      await new Promise((r) => setTimeout(r, 1500 * attempt));
-      continue;
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      const res = await fetch(url, { ...init, signal: controller.signal });
+      clearTimeout(timer);
+      if ((res.status === 503 || res.status === 429) && attempt < retries) {
+        attempt++;
+        await new Promise((r) => setTimeout(r, 1500 * attempt));
+        continue;
+      }
+      return res;
+    } catch (err) {
+      clearTimeout(timer);
+      if (err instanceof DOMException && err.name === 'AbortError') {
+        if (attempt < retries) {
+          attempt++;
+          continue;
+        }
+        throw new Error(`Request timed out after ${timeoutMs / 1000}s. The AI provider did not respond in time.`);
+      }
+      throw err;
     }
-    return res;
   }
 }
 
@@ -288,7 +308,10 @@ export async function runMetadataExtraction(params: {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         contents: [{ parts: [{ text: builtPrompt.fullPrompt }] }],
-        generationConfig: { temperature: 0 },
+        generationConfig: {
+          temperature: 0,
+          responseMimeType: 'application/json',
+        },
       }),
     });
 
