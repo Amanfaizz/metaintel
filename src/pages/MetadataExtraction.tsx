@@ -9,6 +9,7 @@ import {
   Code,
   Play,
   Layers,
+  FileText,
 } from 'lucide-react';
 import { useAppContext } from '../context/AppContext';
 import { FEW_SHOT_EXAMPLES } from '../data/fewShotExamples';
@@ -44,7 +45,7 @@ export const MetadataExtraction: React.FC = () => {
     'ex-e',
   ]);
   const [documentText, setDocumentText] = useState('');
-  const [previewTab, setPreviewTab] = useState<'prompt' | 'schema' | 'examples'>('prompt');
+  const [previewTab, setPreviewTab] = useState<'document' | 'prompt' | 'schema'>('document');
 
   const [isProcessing, setIsProcessing] = useState(false);
   const [batchStatus, setBatchStatus] = useState<string | null>(null);
@@ -424,12 +425,22 @@ export const MetadataExtraction: React.FC = () => {
         </div>
       </div>
 
-      {/* Workspace Split: Prompt/Schema Preview vs Extracted Result */}
+      {/* Workspace Split: Document/Prompt/Schema Preview vs Extracted Result */}
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
-        {/* Left: Prompt & Schema Inspector */}
+        {/* Left: Document Text, Prompt & Schema Inspector */}
         <div className="rounded-lg border border-[#22252C] bg-[#121418] lg:col-span-6 flex flex-col">
           <div className="flex items-center justify-between border-b border-[#22252C] px-4 py-2.5">
             <div className="flex gap-1 text-xs">
+              <button
+                onClick={() => setPreviewTab('document')}
+                className={`inline-flex items-center gap-1 rounded px-2.5 py-1 ${
+                  previewTab === 'document'
+                    ? 'bg-[#1C1F26] text-[#F3F4F6]'
+                    : 'text-[#9CA3AF] hover:text-white'
+                }`}
+              >
+                <FileText className="h-3.5 w-3.5" /> Document Text
+              </button>
               <button
                 onClick={() => setPreviewTab('prompt')}
                 className={`inline-flex items-center gap-1 rounded px-2.5 py-1 ${
@@ -452,12 +463,16 @@ export const MetadataExtraction: React.FC = () => {
               </button>
             </div>
             <span className="font-mono text-[11px] text-[#6B7280]">
-              {builtPrompt.selectedExampleCount} examples
+              {previewTab === 'document'
+                ? `${selectedDoc?.document_id ?? ''} · ${inputVariant} (${documentText.length} ch)`
+                : `${builtPrompt.selectedExampleCount} examples`}
             </span>
           </div>
 
           <pre className="p-4 font-mono text-[11px] leading-relaxed text-[#D1D5DB] whitespace-pre-wrap max-h-[520px] overflow-y-auto bg-[#0B0C0E] rounded-b-lg">
-            {previewTab === 'prompt'
+            {previewTab === 'document'
+              ? documentText || 'Loading document text…'
+              : previewTab === 'prompt'
               ? builtPrompt.fullPrompt
               : JSON.stringify(EXTRACTION_JSON_SCHEMA, null, 2)}
           </pre>
